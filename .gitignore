@@ -1,0 +1,52 @@
+# === Python ===
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# === Node / UI (ui/.gitignore and tools/shot/.gitignore also cover these) ===
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# === Build / run output ===
+out/
+tools/shot/out/
+tools/bun/
+.portage-cache/
+dist-app/
+dist-app.zip
+
+# === Test / runtime data (server-side workbench storage) ===
+.workbenches/
+
+# === Throwaway scratch scripts (brief §12) ===
+scratch/
+
+# === Qwen Code session workspace (local agent scratch, never shipped) ===
+.qwen/
+
+# === Vendored reference downloads (local only, never shipped) ===
+reference/
+
+# === Logs ===
+*.log
+
+# === Local env ===
+.env
+.env.local
+.env.*.local
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

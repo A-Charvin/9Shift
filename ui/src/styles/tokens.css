@@ -1,0 +1,247 @@
+/* Brand font: Plus Jakarta Sans (bundled woff2, OFL - see reference/brand). */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../assets/fonts/PlusJakartaSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../assets/fonts/PlusJakartaSans-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../assets/fonts/PlusJakartaSans-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('../assets/fonts/PlusJakartaSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* 9Shift design tokens.
+ *
+ * Two orthogonal axes:
+ *   data-theme   = dark | light   (surface lightness)
+ *   data-palette = teal | indigo | emerald | amber | rose | slate-cyan  (hue)
+ *
+ * Every palette is defined in BOTH themes, so any combination is first-class -
+ * no palette is "dark only" and no theme is "teal only." JS sets both
+ * attributes on <html>; CSS custom properties cascade from them.
+ *
+ * Defaults (no attributes yet): teal + dark, defined right here in :root so the
+ * first paint is always correct before JS runs.
+ */
+
+:root {
+  color-scheme: dark;
+  /* ---- Structural tokens (theme-agnostic) ---- */
+  --font-sans: 'Plus Jakarta Sans', 'Inter var', 'Inter', system-ui, -apple-system,
+    'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', Consolas,
+    monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  /* Radius by nesting level: xs chips/inners, sm controls, md cards/panels,
+   * lg dialogs, full pills/dots. Do not use literal radii in components. */
+  --radius-xs: 4px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 999px;
+
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --topbar-h: 54px;
+  --panel-w: 300px;
+  --inspector-w: 320px;
+  --runpanel-h: 290px;
+  /* Collapsed docked panels: a reopen rail (side) or strip (run). */
+  --rail-w: 36px;
+  --runrail-h: 40px;
+
+  /* ---- Default color set: teal + dark (also the [data-theme='dark'] base) ---- */
+  --bg: #0b0f17;
+  --bg-elev: #141a26;
+  --bg-elev-2: #1b2332;
+  --panel: #10151f;
+  --border: #3d4a63;
+  --border-strong: #57687f;
+
+  --fg: #e8ecf2;
+  --fg-muted: #aab4c6;
+  --fg-subtle: #97a5bb;
+
+  --accent: #3ed4bb;
+  --accent-hover: #62e5ce;
+  --accent-fg: #04231d;
+  --accent-soft: rgba(62, 212, 187, 0.14);
+  --accent-ring: rgba(62, 212, 187, 0.45);
+
+  --success: #46d98a;
+  --warning: #f6b23a;
+  --danger: #ff6b6b;
+  --danger-soft: rgba(255, 107, 107, 0.14);
+
+  --cat-input: #4cb4ff;
+  --cat-transform: #b98bff;
+  --cat-output: #ffb454;
+  --cat-geospatial: #ff7a9c;
+  --cat-validation: #2dd4a7;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.45);
+
+  --color-picker-chip: #0a0d12;
+  --modal-bg: rgba(10, 14, 26, 0.5);
+
+  --focus-ring: 0 0 0 3px var(--accent-ring);
+}
+
+/* ====================================================================== *
+ * DARK palettes (beyond the teal default). data-theme=dark or unset.
+ * ====================================================================== */
+[data-palette='indigo'] {
+  --bg: #0c0e1a; --bg-elev: #14172a; --bg-elev-2: #1c2140; --panel: #0f1222;
+  --border: #242a4a; --border-strong: #363f6b;
+  --fg: #e7e9f5; --fg-muted: #a7add0; --fg-subtle: #7f86ab;
+  --accent: #7c8cff; --accent-hover: #93a0ff; --accent-fg: #0a0e24;
+  --accent-soft: rgba(124, 140, 255, 0.16); --accent-ring: rgba(124, 140, 255, 0.5);
+  --cat-input: #4cc4ff; --cat-transform: #c58bff; --cat-output: #ffb454; --cat-geospatial: #ff7a9c; --cat-validation: #34d399;
+}
+[data-palette='emerald'] {
+  --bg: #0a120e; --bg-elev: #111c16; --bg-elev-2: #17271e; --panel: #0c150f;
+  --border: #1e2e25; --border-strong: #2d4638;
+  --fg: #e5f1ea; --fg-muted: #9fbdad; --fg-subtle: #78968a;
+  --accent: #34d399; --accent-hover: #5be6b0; --accent-fg: #04241a;
+  --accent-soft: rgba(52, 211, 153, 0.14); --accent-ring: rgba(52, 211, 153, 0.45);
+  --cat-input: #38bdf8; --cat-transform: #a78bfa; --cat-output: #fbbf24; --cat-geospatial: #fb7185; --cat-validation: #2dd4a7;
+}
+[data-palette='amber'] {
+  --bg: #14100a; --bg-elev: #1e1810; --bg-elev-2: #2a2115; --panel: #17120c;
+  --border: #2e2618; --border-strong: #473a26;
+  --fg: #f1ebdf; --fg-muted: #c4b393; --fg-subtle: #9c8a6b;
+  --accent: #f5a623; --accent-hover: #ffb948; --accent-fg: #241601;
+  --accent-soft: rgba(245, 166, 35, 0.16); --accent-ring: rgba(245, 166, 35, 0.5);
+  --cat-input: #4cb4ff; --cat-transform: #b98bff; --cat-output: #ff8a5b; --cat-geospatial: #ff6f91; --cat-validation: #34d399;
+}
+[data-palette='rose'] {
+  --bg: #140d13; --bg-elev: #1e141c; --bg-elev-2: #2a1d27; --panel: #170f15;
+  --border: #2f2230; --border-strong: #4a3447;
+  --fg: #f1e7ee; --fg-muted: #c6a9bc; --fg-subtle: #9c8093;
+  --accent: #f0559b; --accent-hover: #ff77b3; --accent-fg: #2a0417;
+  --accent-soft: rgba(240, 85, 155, 0.16); --accent-ring: rgba(240, 85, 155, 0.5);
+  --cat-input: #4cb4ff; --cat-transform: #b98bff; --cat-output: #ffb454; --cat-geospatial: #5ee0c2; --cat-validation: #34d399;
+}
+[data-palette='slate-cyan'] {
+  --bg: #0d1117; --bg-elev: #161b22; --bg-elev-2: #1d242e; --panel: #11161d;
+  --border: #232b36; --border-strong: #333e4c;
+  --fg: #e3e8ef; --fg-muted: #a4b0bf; --fg-subtle: #808d9d;
+  --accent: #35c6dc; --accent-hover: #55d8ec; --accent-fg: #04222a;
+  --accent-soft: rgba(53, 198, 220, 0.14); --accent-ring: rgba(53, 198, 220, 0.45);
+  --cat-input: #60a5fa; --cat-transform: #a78bfa; --cat-output: #fbbf24; --cat-geospatial: #fb7185; --cat-validation: #2dd4a7;
+}
+
+/* ====================================================================== *
+ * LIGHT theme. Shared status colors + the teal (default palette) surfaces.
+ * Per-palette light overrides follow. data-theme=light flips lightness;
+ * status hues are palette-neutral so they live here once.
+ * ====================================================================== */
+[data-theme='light'] {
+  color-scheme: light;
+  /* Warm paper neutrals: no pure white, no pure black, warm-tinted borders
+   * (the Bootstrap-style "subtle" approach instead of decorative gradients). */
+  --bg: #f2efe9; --bg-elev: #fbf9f5; --bg-elev-2: #f6f3ee; --panel: #f7f4ee;
+  --border: #d9d3c9; --border-strong: #8d8476;
+  --fg: #221f1a; --fg-muted: #5c564c; --fg-subtle: #6b6459;
+
+  --accent: #0b7a66; --accent-hover: #095c4d; --accent-fg: #ffffff;
+  --accent-soft: rgba(11, 122, 102, 0.12); --accent-ring: rgba(11, 122, 102, 0.4);
+
+  --success: #147a48;
+  --warning: #99600a;
+  --danger: #c22f24;
+  --danger-soft: rgba(194, 47, 36, 0.1);
+
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #9a5a08; --cat-geospatial: #d23f68; --cat-validation: #0b7a4e;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 10px 30px rgba(16, 24, 40, 0.12);
+  --shadow-lg: 0 28px 56px rgba(16, 24, 40, 0.16);
+  --focus-ring: 0 0 0 3px var(--accent-ring);
+}
+
+/* Light overrides for each non-teal palette (surfaces + accent + cats retuned
+ * for contrast on white). Status + shadows inherit from [data-theme='light']. */
+[data-palette='indigo'][data-theme='light'] {
+  --bg: #efedf3; --bg-elev: #faf9fc; --bg-elev-2: #f3f1f7; --panel: #f6f4f9;
+  --border: #d8d3e0; --border-strong: #a19ab2;
+  --fg: #1b1826; --fg-muted: #584f68; --fg-subtle: #675d78;
+  --accent: #4f5bd4; --accent-hover: #434ec0; --accent-fg: #ffffff;
+  --accent-soft: rgba(79, 91, 212, 0.11); --accent-ring: rgba(79, 91, 212, 0.4);
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #b56a0a; --cat-geospatial: #d23f68; --cat-validation: #0f9d6b;
+}
+[data-palette='emerald'][data-theme='light'] {
+  --bg: #edf2ee; --bg-elev: #f9fbf9; --bg-elev-2: #f1f5f2; --panel: #f4f8f5;
+  --border: #d3dcd5; --border-strong: #a0afa4;
+  --fg: #182219; --fg-muted: #4e5c51; --fg-subtle: #5f6d63;
+  --accent: #0e9e63; --accent-hover: #0b8253; --accent-fg: #ffffff;
+  --accent-soft: rgba(14, 158, 99, 0.12); --accent-ring: rgba(14, 158, 99, 0.4);
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #b56a0a; --cat-geospatial: #d23f68; --cat-validation: #0f9d6b;
+}
+[data-palette='amber'][data-theme='light'] {
+  --bg: #f4f0e7; --bg-elev: #fcfaf5; --bg-elev-2: #f6f2ea; --panel: #f8f5ee;
+  --border: #ded6c6; --border-strong: #b2a68e;
+  --fg: #241f16; --fg-muted: #625a4a; --fg-subtle: #71685a;
+  --accent: #c07908; --accent-hover: #a5680a; --accent-fg: #ffffff;
+  --accent-soft: rgba(192, 121, 8, 0.12); --accent-ring: rgba(192, 121, 8, 0.4);
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #b5540a; --cat-geospatial: #d23f68; --cat-validation: #0f9d6b;
+}
+[data-palette='rose'][data-theme='light'] {
+  --bg: #f8eef4; --bg-elev: #ffffff; --bg-elev-2: #f8ecf3; --panel: #fbf4f8;
+  --border: #eedbe6; --border-strong: #e0c0d1;
+  --fg: #2a1620; --fg-muted: #6e4f60; --fg-subtle: #8a6d7c;
+  --accent: #d13a7d; --accent-hover: #b82f6c; --accent-fg: #ffffff;
+  --accent-soft: rgba(209, 58, 125, 0.11); --accent-ring: rgba(209, 58, 125, 0.4);
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #b56a0a; --cat-geospatial: #0e9e87; --cat-validation: #0f9d6b;
+}
+[data-palette='slate-cyan'][data-theme='light'] {
+  --bg: #edf2f7; --bg-elev: #ffffff; --bg-elev-2: #eaf0f5; --panel: #f4f8fb;
+  --border: #dce5ec; --border-strong: #c3d1db;
+  --fg: #14202a; --fg-muted: #4f5d6b; --fg-subtle: #6a7886;
+  --accent: #0e8aa0; --accent-hover: #0b7485; --accent-fg: #ffffff;
+  --accent-soft: rgba(14, 138, 160, 0.12); --accent-ring: rgba(14, 138, 160, 0.4);
+  --cat-input: #1f74c4; --cat-transform: #8b3fd1; --cat-output: #b56a0a; --cat-geospatial: #d23f68; --cat-validation: #0f9d6b;
+}
+
+/* ---- Category hue mapping (works for every palette) -------------------- */
+[data-cat='input'] { --cat: var(--cat-input); }
+[data-cat='transform'] { --cat: var(--cat-transform); }
+[data-cat='output'] { --cat: var(--cat-output); }
+[data-cat='geospatial'] { --cat: var(--cat-geospatial); }
+[data-cat='validation'] { --cat: var(--cat-validation); }

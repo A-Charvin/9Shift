@@ -1,0 +1,301 @@
+OBJECTID,Number,STREET_NAM,ADDRESS,BELL_MUNIC,ALPHA_SUFFIX,ADD_LABEL,GlobalID_1
+21557,164,Pine Crescent,164 Pine Crescent,Greater Napanee,,164,5f6dd594-12ae-4238-8ec6-d3c0bad71d80
+21558,166,Pine Crescent,166 Pine Crescent,Greater Napanee,,166,a7736606-93dd-4f48-be53-7cff7cf6f8ef
+21559,168,Pine Crescent,168 Pine Crescent,Greater Napanee,,168,e1026914-4524-488d-bb89-df7e971b4166
+21562,178,Pine Crescent,178 Pine Crescent,Greater Napanee,,178,94a85fff-426a-4bfc-a1ab-54bf0bf2d8a2
+21563,169,Pine Crescent,169 Pine Crescent,Greater Napanee,,169,33e78744-7f0c-4639-a56c-11640708ec5a
+21564,165,Pine Crescent,165 Pine Crescent,Greater Napanee,,165,d7333acd-c3c3-457a-ae5e-767bbdb580f2
+21566,146,Muskie Crescent,146 Muskie Crescent,Greater Napanee,,146,a60845dd-63dd-4684-9a79-7843a5e881cc
+21567,172,Pine Crescent,172 Pine Crescent,Greater Napanee,,172,f00034e1-382e-4cea-950e-4989add07e69
+21568,144,Muskie Crescent,144 Muskie Crescent,Greater Napanee,,144,ce4c8ce3-41e9-4075-b5ba-7ad95a0c453c
+21569,143,Muskie Crescent,143 Muskie Crescent,Greater Napanee,,143,dfb52ece-c0f6-4042-8845-83cc75f40252
+21571,107,Loon Drive,107 Loon Drive,Greater Napanee,,107,07e6ef84-e0ec-413f-972d-bac71288a8f7
+21572,106,Loon Drive,106 Loon Drive,Greater Napanee,,106,7079a6fc-100f-4055-ab19-9c7140c1913a
+21573,100,Kodiak Road,100 Kodiak Road,Greater Napanee,,100,c0afd822-a308-462d-9e2b-5d370eab9094
+21574,98,Kodiak Road,98 Kodiak Road,Greater Napanee,,98,13625426-c408-4462-bec4-534f970aa4c2
+21575,103,Loon Drive,103 Loon Drive,Greater Napanee,,103,292b9a08-aa13-4cf4-8167-f4f246bbc712
+21576,102,Loon Drive,102 Loon Drive,Greater Napanee,,102,597135fc-be62-446c-82d8-f812d3e80046
+21577,97,Kodiak Road,97 Kodiak Road,Greater Napanee,,97,fcc5d5fd-f21c-4636-8c22-e87ba00ee865
+21578,101,Kodiak Road,101 Kodiak Road,Greater Napanee,,101,d83f1a0b-e9f1-4b9a-8989-13108ba0bee2
+21579,173,Pine Crescent,173 Pine Crescent,Greater Napanee,,173,e746e58e-8678-4bc6-8f96-5bc1ec6c1dfb
+21580,174,Pine Crescent,174 Pine Crescent,Greater Napanee,,174,e7b05e2f-1272-4d16-a696-b368b1bdc321
+21581,82,Jay Avenue,82 Jay Avenue,Greater Napanee,,82,f6af04a3-f40d-46fa-980e-8483aeadfb13
+21582,77,Jay Avenue,77 Jay Avenue,Greater Napanee,,77,623ceae7-2f0b-4b1e-9aa6-0d9d2c7ea8d3
+21583,76,Jay Avenue,76 Jay Avenue,Greater Napanee,,76,2f53ce0a-2f73-4df5-bad8-2cb62789dac3
+21585,75,Jay Avenue,75 Jay Avenue,Greater Napanee,,75,8ce356f6-19dc-48f6-8731-5f93ce01b8b8
+21586,74,Jay Avenue,74 Jay Avenue,Greater Napanee,,74,1a308300-34a4-4d21-9288-44fb86ff0050
+21587,80,Jay Avenue,80 Jay Avenue,Greater Napanee,,80,9a895447-6fd4-426f-85ee-6b8a5e6a3d2e
+21588,81,Jay Avenue,81 Jay Avenue,Greater Napanee,,81,32ed9dfb-721d-489e-8027-a0f88fc82173
+21589,73,Jay Avenue,73 Jay Avenue,Greater Napanee,,73,e560219c-3150-4658-a678-f24111390376
+21591,104,Loon Drive,104 Loon Drive,Greater Napanee,,104,9860b7ca-be20-4382-8a88-2b1880739e02
+21592,7,Bass Lane,7 Bass Lane,Greater Napanee,,7,6c2acb68-0b03-4ab1-8c26-6f7b0750848b
+21593,8,Bass Lane,8 Bass Lane,Greater Napanee,,8,0b3b08ef-6cf4-4bc4-9b22-c18e7535746d
+21594,9,Bass Lane,9 Bass Lane,Greater Napanee,,9,37bc237c-7a3a-4748-8dea-ea25a8560d74
+21595,11,Bass Lane,11 Bass Lane,Greater Napanee,,11,84139aa4-df6b-40d9-88f2-4eef7cbeffa5
+21596,26,Bass Crescent,26 Bass Crescent,Greater Napanee,,26,12efe5f0-175f-48d0-9ff0-ab4506573d8f
+21597,32,Eagle Crescent,32 Eagle Crescent,Greater Napanee,,32,acbd81df-ed35-4a36-a59e-9c2f3bdfae4d
+21598,126,Muskie Crescent,126 Muskie Crescent,Greater Napanee,,126,2425091d-0f52-4706-8617-85d32c8ae4ea
+21599,147,Muskie Crescent,147 Muskie Crescent,Greater Napanee,,147,39055130-d5a2-4609-bf75-55f593e5869c
+21600,12,Bass Lane,12 Bass Lane,Greater Napanee,,12,4b0876e9-abac-4c52-8dd7-e9a98cb53e48
+21601,10,Bass Lane,10 Bass Lane,Greater Napanee,,10,510d9100-f279-454c-b410-94bd699323e3
+21603,181,Robin Drive,181 Robin Drive,Greater Napanee,,181,f032024d-c88f-420b-a1d8-e04d0aa4363a
+21604,182,Robin Drive,182 Robin Drive,Greater Napanee,,182,c6603dc5-347e-43c3-b202-01a487a221cf
+21605,184,Robin Drive,184 Robin Drive,Greater Napanee,,184,f4a27a26-5432-412b-920e-a352fffb7fd2
+21607,183,Robin Drive,183 Robin Drive,Greater Napanee,,183,24949450-4b1c-4897-b913-0cabb88c06bb
+21609,94,Jay Avenue,94 Jay Avenue,Greater Napanee,,94,6f2c0530-276f-4fd9-9cda-ffd0014b0ffe
+21610,95,Jay Avenue,95 Jay Avenue,Greater Napanee,,95,2328cf60-6364-47ef-b3cc-1ce09cda45ef
+21611,96,Jay Avenue,96 Jay Avenue,Greater Napanee,,96,d4a12c50-8325-4b4b-932f-7dca7d277e59
+21614,176,Pine Crescent,176 Pine Crescent,Greater Napanee,,176,4a07a1c2-081d-4596-8a06-8d36968acb4e
+21615,177,Pine Crescent,177 Pine Crescent,Greater Napanee,,177,aab14ad3-a47b-408b-8ad6-ff6a7b1f9d45
+21617,175,Pine Crescent,175 Pine Crescent,Greater Napanee,,175,c98a5f3f-247e-4cb3-87b0-6eaa493ef5b5
+21621,193,Trout Crescent,193 Trout Crescent,Greater Napanee,,193,0ddf32b2-2e96-4d58-bb99-db18cad582e5
+21622,187,Pine Crescent,187 Pine Crescent,Greater Napanee,,187,9f4bb726-d336-4d4e-a841-6acf2a7a4f10
+21624,186,Pine Crescent,186 Pine Crescent,Greater Napanee,,186,7a1e4cf5-81c4-47ed-812a-614031ea99b6
+21625,194,Trout Crescent,194 Trout Crescent,Greater Napanee,,194,41b04fe6-526d-4f10-a33a-a086c7a0b6ac
+21629,204,Trout Crescent,204 Trout Crescent,Greater Napanee,,204,d3f965e8-8eac-44b3-a6d8-41df0de3892d
+21630,205,Trout Crescent,205 Trout Crescent,Greater Napanee,,205,01e5b055-b521-4d30-84b0-6f26bfa9afcd
+21631,206,Trout Crescent,206 Trout Crescent,Greater Napanee,,206,ef190ea4-1f95-4584-b3a6-e3c3ca5f6c22
+21632,207,Trout Crescent,207 Trout Crescent,Greater Napanee,,207,1e1b36c8-677f-4b6e-8a79-a8abf13b502b
+21633,208,Trout Crescent,208 Trout Crescent,Greater Napanee,,208,7e57a395-1b0c-40c0-9014-36cdcd2b386c
+21634,209,Trout Crescent,209 Trout Crescent,Greater Napanee,,209,159a1fbd-84c2-4e69-8c7e-3df5ace2164d
+21635,200,Trout Crescent,200 Trout Crescent,Greater Napanee,,200,6269962c-46e4-445b-9b60-ca2845ed050a
+21636,192,Pine Crescent,192 Pine Crescent,Greater Napanee,,192,61991a03-5db0-4d0e-985c-e8b62b21a046
+21637,191,Pine Crescent,191 Pine Crescent,Greater Napanee,,191,9948a519-3d89-45f9-a294-b18e4bea8975
+21638,190,Pine Crescent,190 Pine Crescent,Greater Napanee,,190,d9ac6ec1-5a50-46ed-b2ca-f46707aceb73
+21639,189,Pine Crescent,189 Pine Crescent,Greater Napanee,,189,722d02e0-b84d-4cce-aabe-68ea13a702ec
+21640,188,Pine Crescent,188 Pine Crescent,Greater Napanee,,188,29551a3f-f443-4563-9e5c-526bc8e3f702
+21641,195,Trout Crescent,195 Trout Crescent,Greater Napanee,,195,7192a86a-8be9-4924-9783-6faea90dd0c6
+21642,196,Trout Crescent,196 Trout Crescent,Greater Napanee,,196,18b4bee3-6afb-4cb3-86d2-3d2060978ce0
+21643,197,Trout Crescent,197 Trout Crescent,Greater Napanee,,197,90995ca5-1ff7-4e9d-8105-16a45076bbf0
+21644,198,Trout Crescent,198 Trout Crescent,Greater Napanee,,198,c0a84be5-40f1-4dfd-9661-0f2d43a19100
+21645,199,Trout Crescent,199 Trout Crescent,Greater Napanee,,199,e5643538-f271-4426-ae15-b5538d2cf279
+21649,83,Jay Avenue,83 Jay Avenue,Greater Napanee,,83,8ce9c264-3487-4407-b656-b0cc4da8b1f9
+21650,122,Center Lane,122 Center Lane,Greater Napanee,,122,d56820e5-c6d4-46fc-a997-5f1057b46ff3
+21652,31,Center Lane,31 Center Lane,Greater Napanee,,31,fae640bc-2c7a-400f-a608-e4b7b31b5b8d
+21653,30,Center Lane,30 Center Lane,Greater Napanee,,30,13017116-04ea-4ca9-8b36-476a4bcaa87e
+21654,29,Center Lane,29 Center Lane,Greater Napanee,,29,f73721eb-6c09-4d86-8d92-a56b03336c7a
+21655,25,Bass Crescent,25 Bass Crescent,Greater Napanee,,25,d938a3e3-b68c-4d90-8bd4-7b85c94c2730
+21656,13,Bass Crescent,13 Bass Crescent,Greater Napanee,,13,fb483259-9f56-43ac-9d8a-f3b7699c8e74
+21657,22,Eagle Crescent,22 Eagle Crescent,Greater Napanee,,22,c2580062-5546-4a24-a0f9-4a617a1cb365
+21659,28,Eagle Crescent,28 Eagle Crescent,Greater Napanee,,28,91c776d1-df4c-410f-8a90-4c77bc1ee62b
+21662,69,Jay Avenue,69 Jay Avenue,Greater Napanee,,69,9db16880-3f07-4842-9e64-28c7de575d74
+21663,70,Jay Avenue,70 Jay Avenue,Greater Napanee,,70,fe0e5876-13ad-4100-aa58-67f493c6b3b2
+21664,71,Jay Avenue,71 Jay Avenue,Greater Napanee,,71,6ae4b964-f5b1-4dcf-b9a9-f46b6c0cbc3a
+21665,72,Jay Avenue,72 Jay Avenue,Greater Napanee,,72,e6f644a8-22a2-47ed-af9d-b1ca244225b8
+21666,,Pickerel Park Rv Resort,Site 14 Pickerel Park Rv Resort,Greater Napanee,,,508b0eef-8466-4511-9b5c-20d303fc2087
+21667,Unknown Address,Adolphustown Park Road,Unknown Address Adolphustown Park Road,Greater Napanee,,Unknown Address,005dc0f8-8cac-4f71-a43c-af3a54391bcb
+21668,481,Hollandville Street,481 Hollandville Street,Greater Napanee,,481,c0163628-3fac-4813-a405-ffcbc244d8fd
+21669,483,Hollandville Street,483 Hollandville Street,Greater Napanee,,483,9e035b63-2073-4d29-b720-c6c51a8d7152
+21670,48,48 Hollandville Street,48 Hollandville Street,Greater Napanee,,48,37856d7d-ee40-4d89-b924-8c413b31a692
+21671,47,Hollandville Street,47 Hollandville Street,Greater Napanee,,47,b1a55d0d-5c07-4af0-b58d-11b8ebbbab98
+21672,46,Hollandville Street,46 Hollandville Street,Greater Napanee,,46,cc61a268-045f-4e0a-91ff-ba485e3f499e
+21673,45,Hollandville Street,45 Hollandville Street,Greater Napanee,,45,dbc003b4-069c-4bbc-99e4-41e568520d11
+21674,44,Hollandville Street,44 Hollandville Street,Greater Napanee,,44,b80d5399-9e64-41f0-a21e-f539ed0a872a
+21675,122,Colonel Johnson Circle,122 Colonel Johnson Circle,Greater Napanee,,122,518453de-d3e3-4402-a427-cc0a28d3ce5e
+21676,123,Colonel Johnson Circle,123 Colonel Johnson Circle,Greater Napanee,,123,29e73f28-fcea-436e-835a-f80a56afef0f
+21677,124,124 Colonel Johnson Circle,124 Colonel Johnson Circle,Greater Napanee,,124,2e60941b-2155-4617-a9de-7601bb158769
+21678,125,Colonel Johnson Circle,125 Colonel Johnson Circle,Greater Napanee,,125,fcaa56ff-aca6-4a78-8aa5-46dde073318c
+21679,126,Colonel Johnson Circle,126 Colonel Johnson Circle,Greater Napanee,,126,9dafd20d-2ed6-4285-9c97-416b604e1d8d
+21680,139,Colonel Johnson Circle,139 Colonel Johnson Circle,Greater Napanee,,139,3ce4edb0-90d5-4e46-a191-3a46377fc5ca
+21681,138,Colonel Johnson Circle,138 Colonel Johnson Circle,Greater Napanee,,138,99911238-80b1-478c-ba45-3fcfe9ad024b
+21682,140,Major Vanalstine Street,140 Major Vanalstine Street,Greater Napanee,,140,cfda58cb-b270-4c35-ba9d-cd9b7109a9a7
+21683,141,Major Vanalstine Street,141 Major Vanalstine Street,Greater Napanee,,141,274be4eb-b654-4c18-9621-b8bcac2a122d
+21684,143,Major Vanalstine Street,143 Major Vanalstine Street,Greater Napanee,,143,1be062ec-ab57-49ca-86b2-0e8afe40e16c
+21685,137,Colonel Johnson Circle,137 Colonel Johnson Circle,Greater Napanee,,137,fde68bc1-077d-4d41-b565-d7e9ad419903
+21686,136,Colonel Johnson Circle,136 Colonel Johnson Circle,Greater Napanee,,136,904385bd-9396-4c12-a3d0-642391ddd27e
+21687,135,Colonel Johnson Circle,135 Colonel Johnson Circle,Greater Napanee,,135,a27127c6-9b0a-4969-8380-3e99d672915c
+21688,134,Colonel Johnson Circle,134 Colonel Johnson Circle,Greater Napanee,,134,e547f59a-6c28-44b6-9f74-e8f39a0624ef
+21689,144,Major Vanalstine Street,144 Major Vanalstine Street,Greater Napanee,,144,bb0f4acf-b9f3-41b9-a9a4-a70ef0a07034
+21690,133,Colonel Johnson Circle,133 Colonel Johnson Circle,Greater Napanee,,133,0006a0c8-927d-4e08-be85-89fd9df3ee58
+21691,130,Colonel Johnson Circle,130 Colonel Johnson Circle,Greater Napanee,,130,a2deeecc-f362-4002-a42b-6bac7ca6abb4
+21692,145,Major Vanalstine Street,145 Major Vanalstine Street,Greater Napanee,,145,25c02396-d7c4-436f-b8f6-82ddef79d3b1
+21693,128,Colonel Johnson Circle,128 Colonel Johnson Circle,Greater Napanee,,128,3e79df99-d40c-4299-93a8-fb7f432b0043
+21694,129,Colonel Johnson Circle,129 Colonel Johnson Circle,Greater Napanee,,129,963b6dda-8f2c-4a1f-8157-83a7391a3bd8
+21695,127,Colonel Johnson Circle,127 Colonel Johnson Circle,Greater Napanee,,127,9d93d2c0-d89c-4ed5-b881-352514392df7
+21696,146,Major Vanalstine Street,146 Major Vanalstine Street,Greater Napanee,,146,467d72d5-62eb-42aa-9448-70e3b76f1932
+21697,148,Major Vanalstine Street,148 Major Vanalstine Street,Greater Napanee,,148,81c40c29-c2f7-476a-a701-af79fdc044f3
+21698,110,Lieutenant Ruttan Street,110 Lieutenant Ruttan Street,Greater Napanee,,110,03079fe6-baae-4459-a74d-d0ff880f6b4b
+21699,111,Lieutenant Ruttan Street,111 Lieutenant Ruttan Street,Greater Napanee,,111,47d5d5cf-d42b-45fb-9173-044801f47d23
+21700,112,Lieutenant Ruttan Street,112 Lieutenant Ruttan Street,Greater Napanee,,112,c52bae16-aa7c-4e07-b4d0-a765a090977d
+21701,113,Lieutenant Ruttan Street,113 Lieutenant Ruttan Street,Greater Napanee,,113,d0ddee09-f529-4df1-a565-e7ad3b374a31
+21702,114,Lieutenant Ruttan Street,114 Lieutenant Ruttan Street,Greater Napanee,,114,08c07794-a4ff-4b8e-af0c-3314b74310bf
+21703,115,Lieutenant Ruttan Street,115 Lieutenant Ruttan Street,Greater Napanee,,115,7c1f9de5-ed81-4aa9-821d-84ba937b1744
+21704,116,Lieutenant Ruttan Street,116 Lieutenant Ruttan Street,Greater Napanee,,116,b582ca53-8de4-463e-b68d-21ab62c4fa31
+21705,120,Hollandville Street,120 Hollandville Street,Greater Napanee,,120,6381a7e2-1433-4842-95eb-a065acad34b7
+21706,119,Hollandville Street,119 Hollandville Street,Greater Napanee,,119,53aa7f64-6f98-454e-ba51-c6db37ff0480
+21707,118,Hollandville Street,118 Hollandville Street,Greater Napanee,,118,2414c6a9-22c7-4897-9908-95084076baa3
+21708,121,Hollandville Street,121 Hollandville Street,Greater Napanee,,121,61aff898-542d-400c-9e4c-81da2773d92e
+21709,101,Lieutenant Ruttan Street,101 Lieutenant Ruttan Street,Greater Napanee,,101,a1e14c70-4b8a-4ff4-8d09-74172d4b243c
+21710,102,Lieutenant Ruttan Street,102 Lieutenant Ruttan Street,Greater Napanee,,102,af262043-df32-4ea0-86ea-88d045525826
+21711,103,Lieutenant Ruttan Street,103 Lieutenant Ruttan Street,Greater Napanee,,103,ec4c3c8d-bb87-48f7-9478-121b264ce0e7
+21712,104,Lieutenant Ruttan Street,104 Lieutenant Ruttan Street,Greater Napanee,,104,04489b16-5294-4f23-b2b4-ba108e7e64e3
+21717,100,Lieutenant Ruttan Street,100 Lieutenant Ruttan Street,Greater Napanee,,100,6d70b72d-773d-45af-a575-5357154526c9
+21718,74,Major Vanalstine Street,74 Major Vanalstine Street,Greater Napanee,,74,ea44f9fe-d7d3-4681-9c55-9fd548d1b68e
+21719,85,Captain Maybee Street,85 Captain Maybee Street,Greater Napanee,,85,f94634cb-05ef-40ad-b2ee-0042425825f2
+21720,73,Major Vanalstine Street,73 Major Vanalstine Street,Greater Napanee,,73,75f4bd96-d037-48c2-a4c4-f49c3ffe7b9a
+21721,86,Captain Maybee Street,86 Captain Maybee Street,Greater Napanee,,86,0ca45c18-3c10-4e40-abee-0af72057196b
+21722,87,Captain Maybee Street,87 Captain Maybee Street,Greater Napanee,,87,ecd0bc17-933b-48c0-9b0e-d1aeb4d92aad
+21723,72,Major Vanalstine Street,72 Major Vanalstine Street,Greater Napanee,,72,2dd20131-ecd7-4f74-a02e-31413690e33c
+21724,88,Captain Maybee Street,88 Captain Maybee Street,Greater Napanee,,88,d30f2a16-3cf7-4494-b8cd-72f4655bdf3d
+21725,71,Major Vanalstine Street,71 Major Vanalstine Street,Greater Napanee,,71,ed933e54-74a7-49d2-a0d8-da7af2ed3c24
+21726,70,Major Vanalstine Street,70,Greater Napanee,,70,218adb7e-5fe9-4c51-b08e-98b28c1b5927
+21727,90,Captain Maybee Street,90 Captain Maybee Street,Greater Napanee,,90,643274bd-a2dc-4101-acca-e8c8f8beb193
+21728,66,Major Vanalstine Street,66 Major Vanalstine Street,Greater Napanee,,66,41b53ee1-e339-4072-a067-dbb4123a8b48
+21729,69,Major Vanalstine Street,69 Major Vanalstine Street,Greater Napanee,,69,d130ad09-3ffc-4f91-a372-d797c0993e13
+21730,93,Captain Maybee Street,93 Captain Maybee Street,Greater Napanee,,93,e7e04cc2-db87-42b0-b3d9-88ba24ca044d
+21731,94,Lieutenant Ruttan Street,94 Lieutenant Ruttan Street,Greater Napanee,,94,3a4ccfab-4ea1-4647-a42e-1731b278c164
+21732,95,Lieutenant Ruttan Street,95 Lieutenant Ruttan Street,Greater Napanee,,95,bc0ba127-0e24-4e2d-b7f0-d689d6a53c99
+21733,96,Lieutenant Ruttan Street,96 Lieutenant Ruttan Street,Greater Napanee,,96,76520bb1-6764-48b2-8bcc-09719eb55f17
+21734,97,Lieutenant Ruttan Street,97 Lieutenant Ruttan Street,Greater Napanee,,97,d3370acc-e228-4415-9452-fbb63c3ccd79
+21735,98,Lieutenant Ruttan Street,98 Lieutenant Ruttan Street,Greater Napanee,,98,a7c916c3-ac41-4770-be8e-b19c039c9e9f
+21736,99,Lieutenant Ruttan Street,99 Lieutenant Ruttan Street,Greater Napanee,,99,6973d439-c646-49a5-b405-a48206f8532e
+21737,67,Major Vanalstine Street,67,Greater Napanee,,67,1de652c1-f040-45c7-b02c-c029e85d0277
+21738,92,Captain Maybee Street,92 Captain Maybee Street,Greater Napanee,,92,12be14e5-23c0-43b7-843a-30aafc8e2027
+21739,43,Harry Danford Way,43 Harry Danford Way,Greater Napanee,,Site 43,86c1c5f6-651b-42c8-bf33-ef1875e8c07c
+21740,42,Harry Danford Way,42 Harry Danford Way,Greater Napanee,,Site 42,c526451c-340b-4c5a-b445-de3c2721cfbe
+21741,41,Harry Danford Way,41 Harry Danford Way,Greater Napanee,,Site 41,5a5f5437-e133-4271-9cc9-2df6977a3a6c
+21742,40,Harry Danford Way,40 Harry Danford Way,Greater Napanee,,Site 40,ae086ab2-66fa-4c51-8378-6f07391139c6
+21743,3,Harry Danford Way,3 Harry Danford Way,Greater Napanee,,Site 3,7306ce21-9fa4-4579-ac6a-868efec37a83
+21744,28,Harry Danford Way,28 Harry Danford Way,Greater Napanee,,Site 28,78ad533f-6e20-44d7-9b9f-345ebbe74d4d
+21745,29,Harry Danford Way,29 Harry Danford Way,Greater Napanee,,Site 29,76c0c31a-856c-4428-ab0a-511f118ee817
+21746,30,Harry Danford Way,30 Harry Danford Way,Greater Napanee,,Site 30,4efd4432-8b7c-4f39-a0e3-f2b0c974140d
+21747,33,Harry Danford Way,33 Harry Danford Way,Greater Napanee,,Site 33,6b6f74c4-929a-497c-9154-84c859862a28
+21748,32,Harry Danford Way,32 Harry Danford Way,Greater Napanee,,Site 32,a393f9d4-b905-4b14-b2a2-9dfb78401577
+21749,31,Harry Danford Way,31 Harry Danford Way,Greater Napanee,,Site 31,65b46912-3545-4fe9-aca7-cd92ac20969a
+21750,36,Harry Danford Way,36 Harry Danford Way,Greater Napanee,,Site 36,b3c73608-f81d-4aa9-99fe-934a58d85e52
+21751,37,Harry Danford Way,37 Harry Danford Way,Greater Napanee,,Site 37,8cec3e17-b1a5-4804-8689-acaf82538f7c
+21753,19,Harry Danford Way,19 Harry Danford Way,Greater Napanee,,Site 19,6c3ea411-9758-475b-bc0b-67731fa06cd7
+21754,18,Harry Danford Way,18 Harry Danford Way,Greater Napanee,,Site 18,23e8f6ed-cdbf-4256-ac12-17a710ee0e70
+21755,17,Harry Danford Way,17 Harry Danford Way,Greater Napanee,,Site 17,853ce073-3385-4c86-b138-92442d079209
+21756,16,Harry Danford Way,16,Greater Napanee,,Site 16,8a9fdcfc-bb0b-4c16-9d39-8a50b2acd7e0
+21757,15,Harry Danford Way,15 Harry Danford Way,Greater Napanee,,Site 15,3e23a141-3196-4225-9c9d-0fd9f3a9641f
+21758,14,Harry Danford Way,14 Harry Danford Way,Greater Napanee,,Site 14,c88202db-497f-4e6d-9f09-9f1735a753e6
+21759,13,Harry Danford Way,13 Harry Danford Way,Greater Napanee,,Site 13,d30f801c-c697-4053-b8d2-62fc99e486ae
+21760,12,Harry Danford Way,12 Harry Danford Way,Greater Napanee,,Site 12,b0e5bc55-379c-4795-831c-492edf9aad68
+21761,11,Harry Danford Way,11 Harry Danford Way,Greater Napanee,,Site 11,b57e66c3-52a9-4cdb-ae3c-f1a7ee186063
+21762,27,Harry Danford Way,27 Harry Danford Way,Greater Napanee,,Site 27,43af9357-096a-4e1e-ab9d-f6de86bb1e72
+21763,26,Harry Danford Way,26 Harry Danford Way,Greater Napanee,,Site 26,525469cc-d786-4b73-8119-ddeca8191d7f
+21764,25,Harry Danford Way,25 Harry Danford Way,Greater Napanee,,Site 25,fbdb0f75-02ec-422c-981c-0bff433e9f73
+21765,24,Harry Danford Way,24 Harry Danford Way,Greater Napanee,,Site 24,8f94cae5-9c98-4b4a-9c23-e50084f9b2f0
+21766,23,Harry Danford Way,23 Harry Danford Way,Greater Napanee,,Site 23,a4e9e3c3-75e4-442d-bf4f-4c3967dda9bc
+21767,22,Harry Danford Way,22 Harry Danford Way,Greater Napanee,,Site 22,6271b27a-83b3-4e8d-b16f-84540f770cc7
+21768,21,Harry Danford Way,21 Harry Danford Way,Greater Napanee,,Site 21,ba502d97-df75-49c3-b746-89e352bc7dad
+21769,10,Harry Danford Way,10 Harry Danford Way,Greater Napanee,,Site 10,621f995f-bf60-4890-9071-9316be9e241b
+21770,9,Harry Danford Way,9 Harry Danford Way,Greater Napanee,,Site 9,779a21d5-a297-477a-befa-789ff368bf68
+21771,8,Harry Danford Way,8 Harry Danford Way,Greater Napanee,,Site 8,12736898-f21e-40f8-8e0b-74c01e4a63f2
+21772,7,Harry Danford Way,Harry Danford Way,Greater Napanee,,Site 7,9c3e18d5-91c3-4ce8-b156-4780bc8f4cd6
+21773,6,Harry Danford Way,6 Harry Danford Way,Greater Napanee,,Site 6,4d5a50c0-9612-48fa-88e8-7f073ebdef9b
+21775,2,Harry Danford Way,2 Harry Danford Way,Greater Napanee,,Site 2,e7957c6a-395c-4920-aff2-466f1342bdd7
+21776,1,Harry Danford Way,1 Harry Danford Way,Greater Napanee,,Site 1,ea241d40-e5d2-44a3-ab36-4c337da88ddc
+21777,4,Harry Danford Way,4 Harry Danford Way,Greater Napanee,,Site 4,2a25de43-7d56-4c47-a298-1d12cb91d913
+21778,158,Major Vanalstine Street,158 Major Vanalstine Street,Greater Napanee,,158,d1541267-e354-4ae6-8cab-5f3392b64ada
+21779,157,157 Major Vanalstine Street,157 Major Vanalstine Street,Greater Napanee,,157,3f649cd6-0003-4476-bb54-fc8a328d0b80
+21780,156,Major Vanalstine Street,156 Major Vanalstine Street,Greater Napanee,,156,f094cd0d-463f-4e33-b1e3-812eabef1a0b
+21781,155,Major Vanalstine Street,155 Major Vanalstine Street,Greater Napanee,,155,5fb418bc-5b17-46e5-b39a-25f7f338d85b
+21782,154,Major Vanalstine Street,154,Greater Napanee,,154,dde1ffff-56ae-4cf1-8bb8-f993c04ce08b
+21783,153,Major Vanalstine Street,153 Major Vanalstine Street,Greater Napanee,,153,4db940ce-176d-41ae-931f-94a46d727cce
+21784,151,Major Vanalstine Street,151 Major Vanalstine Street,Greater Napanee,,151,c51c7a2d-c0a1-4bf9-aff5-f97005b903a1
+21785,152,Major Vanalstine Street,152 Major Vanalstine Street,Greater Napanee,,152,2ae9928d-7c36-425c-b73b-95a76dcb9569
+21786,150,Major Vanalstine Street,150 Major Vanalstine Street,Greater Napanee,,150,14e6236c-7b6a-4155-a9be-18ea983150ae
+21789,132,Colonel Johnson Circle,132 Colonel Johnson Circle,Greater Napanee,,132,d6a3d648-a2fa-404a-aff4-544dae5571e6
+21790,131,Colonel Johnson Circle,131 Colonel Johnson Circle,Greater Napanee,,131,cee02683-5d66-48e4-9b4a-1de8e8636cc8
+21791,49,Hollandville Street,49 Hollandville Street,Greater Napanee,,49,77d8ce0d-682d-437e-b03b-4e05e21bdd76
+21792,50,Hollandville Street,50 Hollandville Street,Greater Napanee,,50,52bd1b96-66de-4faa-aa2a-8a1a6cc570f1
+21793,51,Hollandville Street,51 Hollandville Street,Greater Napanee,,51,6ed3290b-9866-41ae-b147-d974660842da
+21794,56,Delancey Lane,56 Delancey Lane,Greater Napanee,,56,5ba9bb39-3f83-4e49-a6e8-c172eb9cbc36
+21795,57,Delancey Lane,57 Delancey Lane,Greater Napanee,,57,e0856b12-af3a-4585-94c6-077b8612abac
+21796,58,Delancey Lane,58 Delancey Lane,Greater Napanee,,58,e5362c1a-6706-43c0-ba0f-adb2c5596dbb
+21797,59,Delancey Lane,59 Delancey Lane,Greater Napanee,,59,58d58396-896b-4fb9-926a-4dd61f41f4d2
+21798,60,Delancey Lane,60 Delancey Lane,Greater Napanee,,60,faa21f1b-5c61-46c2-b893-04ad38bad7ef
+21799,61,Delancey Lane,61 Delancey Lane,Greater Napanee,,61,17fb94e1-e0d6-4402-b79a-b28169f274e3
+21800,62,Delancey Lane,62 Delancey Lane,Greater Napanee,,62,9762d091-a693-4c19-b98d-e3ad41332c76
+21801,55,Delancey Lane,55 Delancey Lane,Greater Napanee,,55,a939251f-f9c1-4d12-8ad8-31c65b04a98d
+21802,54,Delancey Lane,54 Delancey Lane,Greater Napanee,,54,4019ef83-3652-4ff7-97cd-a7ded4af80ec
+21803,53,Delancey Lane,53 Delancey Lane,Greater Napanee,,53,14373bfc-cce9-4a22-96d0-757602f36c4b
+21804,52,Delancey Lane,52 Delancey Lane,Greater Napanee,,52,b240ce00-35e9-4c60-a7a2-7fa2e694d261
+21805,20,Harry Danford Way,20 Harry Danford Way,Greater Napanee,,Site 20,cca7d78b-88c2-484a-aac1-1fa6823dc44f
+21806,4962,County Road 8,4962 County Road 8,Greater Napanee,,4962,ea7ecdfc-9901-41c1-911e-22e5fe94330e
+21807,22,Slate Falls Road,22 Slate Falls Road,Addington Highlands,,22,af32c840-6fb8-4e79-8b28-74d6ca2fadb9
+21808,153,Oborne Point Road,153 Oborne Point Road,Addington Highlands,,153,013437c9-9e79-4264-be34-1b05a3eef48a
+21809,33,Jacques Bay Road,33 Jacques Bay Road,Addington Highlands,,33,c72ee142-3856-4edb-8719-7923795d29d3
+21810,1503,Hughes Landing Road,1503B Hughes Landing Road,Addington Highlands,B,1503B,a70a2ee5-e563-4d64-8d76-81f807b2aef7
+21811,1605,Hughes Landing Road,1605 Hughes Landing Road,Addington Highlands,,1605,8c691f2a-a8b0-4e65-bc15-acad8c3991e6
+21812,253,Unknown Island Name - Skootamatta Lake (Water Access Only),253 Unknown Island Name - Skootamatta Lake (Water Access Only),Addington Highlands,,253,ac142e19-a28c-4576-b649-c114b787d302
+21813,585,Little Creek Road,585 Little Creek Road,Greater Napanee,,585,e7095630-656f-4938-976e-28ed0df1be05
+21819,Unknown Address,Lime Lake Road,Unknown Address Lime Lake Road,Greater Napanee,,Unknown Address,1e1c090e-97f0-4a15-91e9-0ab605a6edad
+21820,Unknown Address,Lime Lake Road,Unknown Address Lime Lake Road,Greater Napanee,,Unknown Address,3ea6a34f-6d6e-4f66-a988-e7927d6a3ef8
+21822,Unknown Address,Gilmore Road,Unknown Address Gilmore Road,Stone Mills,,Unknown Address,363ed8ab-6a90-4643-bb4a-9c940f655621
+21823,12220,Highway 41,12220 Highway 41,Addington Highlands,,12220,a8ba7f09-8f4b-4407-958a-7fd12f8d5cf0
+21824,341,Matawatchan Road,341 Matawatchan Road,Addington Highlands,,341,9405740d-ba8a-41bd-b02a-372ca4c7fc22
+21825,Unknown Address,Matawatchan Road,Unknown Address Matawatchan Road,Addington Highlands,,Unknown Address,a798353b-a3e3-4feb-90a1-076cecd4f12d
+21826,942,Matawatchan Road,942 Matawatchan Road,Addington Highlands,,942,2fcfda9c-c632-483a-b422-875ad0ce79a5
+21827,Unknown Address,Matawatchan Road,Unknown Address Matawatchan Road,Addington Highlands,,Unknown Address,63232267-03bd-44c5-bb43-7d24d4063638
+21828,298,Highway 28,298 Highway 28,Addington Highlands,,298,73bc1625-219c-4a5e-bc69-bf842b524d76
+21829,2240,Highway 28,2240 Highway 28,Addington Highlands,,2240,558a1ddf-78cc-4a17-9fb3-241892a04541
+21831,504,Highway 28,504 Highway 28,Addington Highlands,,504,e21fccee-4c84-44a9-a673-a2d060832b28
+21832,614,Highway 28,614 Highway 28,Addington Highlands,,614,c60b0641-976a-4527-b563-a59b4c493881
+21833,560,Highway 28,560 Highway 28,Addington Highlands,,560,9fcb749a-d52f-458b-9428-211261d3d25f
+21834,Unknown Address,Addington Road 7,Unknown Address Addington Road 7,Addington Highlands,,Unknown Address,212ee6b5-b8f7-469b-b249-73daa50445c1
+21835,127,Ashby Lake Road,127 Ashby Lake Road,Addington Highlands,,127,07d9f92c-31a5-4655-a16a-918d0a9ec89c
+21836,260,Brooks Road,260 Brooks Road,Addington Highlands,,260,f8334b84-13f4-4a46-854f-4f73885067a5
+21838,501,Moscow Road,501 Moscow Road,Stone Mills,,501,ac57ee90-982b-453f-90d5-093ea7d23d7f
+21839,259,County Road 14,259 County Road 14,Stone Mills,,259,88d73a5b-8ecf-4c02-9d8e-c4b2aef6238d
+21840,132,Pinecrest Road,132 Pinecrest Road,Stone Mills,,132,e295d62d-598c-41cc-b5d2-40159ecc4c83
+21841,1902,Ninth Concession Road,1902 Ninth Concession Road,Stone Mills,,1902,b43410e3-3f4f-435b-97fe-9167f7db51d5
+21842,72,Buckshot Drive,72 Buckshot Drive,Addington Highlands,,72,730a1e9e-062f-4aa5-b85f-1a9919a1940d
+21843,147,Buckshot Drive,147 Buckshot Drive,Addington Highlands,,147,79d5c5f1-723e-46e0-8ba1-bfe5f4a79781
+21845,10997,Highway 33,10997B Highway 33,Greater Napanee,B,10977B,93c4cee3-18fa-4b94-ad47-57efee81f857
+21850,7609,County Road 2,7609 County Road 2,Greater Napanee,,7609,dd9c99b5-9340-4303-8ba1-a62852e75c38
+21851,7626,County Road 2,7626 County Road 2,Greater Napanee,,7626,0fc99855-8f7f-45fd-9883-c70daa6b18f7
+21852,Unknown Address,Embury Road,Unknown Address Embury Road,Stone Mills,,Unknown Address,d389e2d2-1bf3-479d-b5ec-dccf7646c249
+21853,989,County Road 9,989 County Road 9,Greater Napanee,,989,ffa9ee43-4f76-43af-9c61-39f3b8237da5
+21859,47,Third Concession Road,47 Third Concession Road,Greater Napanee,,47,845784b8-b647-4f02-947e-51d67eddc37c
+21860,32,Dorland Drive,32 Dorland Drive,Greater Napanee,,32,10931615-1611-44e6-bc76-ad2aca53b0ec
+21861,1224,County Road 8,1224 County Road 8,Greater Napanee,,1224,61b0f51d-ac39-460a-9d07-69dbb73bec64
+21862,Unknown Address,Napanee River,Unknown Address Napanee River,Greater Napanee,,Unknown Address,e8bb739b-fb42-4530-9cc9-6ff346f0999c
+21863,9721,County Road 2,9721A County Road 2,Greater Napanee,A,9721A,4e889504-76d1-4bdb-b57f-fb55ba7de99c
+21864,9721,County Road 2,9721B County Road 2,Greater Napanee,B,9721B,de6a2c07-efb1-4ed0-8d2d-d9fae56c8cde
+21865,9721,County Road 2,9721C County Road 2,Greater Napanee,C,9721C,0666c33f-524f-4ccb-a639-71ffcc3bfa30
+21866,9715,County Road 2,9715A County Road 2,Greater Napanee,A,9715A,685c8ab3-2a48-407c-a982-3f95842434cc
+21875,1270,County Road 1 East,1270 County Road 1 East,Stone Mills,,1270,bf32e92b-b366-4ef7-b913-202b7feef6ae
+21876,56,Dorland Drive,56 Dorland Drive,Greater Napanee,,56,93103042-f12d-471c-b443-a113f7e93e66
+21877,60,Dorland Drive,60 Dorland Drive,Greater Napanee,,60,1c6f519a-1957-4a4f-9689-45dded74f76d
+21880,Unknown Address,County Road 9,Unknown Address County Road 9,Greater Napanee,,Unknown Address,81475c14-874c-4586-bb3f-9df6e49870da
+21881,Unknown Address,Napanee River,Unknown Address Napanee River,Greater Napanee,,Unknown Address,bae9c2b5-8f60-4871-9b40-cebd02de6a07
+21882,737,County Road 9,737 County Road 9,Greater Napanee,,737,b6838578-30d2-4a90-b89c-bd2ab536b754
+21883,679,County Road 8,679 County Road 8,Greater Napanee,,679,4d4b18c7-854b-479f-849e-ed713146a7fc
+21884,2605,County Road 11,2605 County Road 11,Greater Napanee,,2605,3e4ff50b-df15-499e-bbfd-1081bd8da34b
+21888,352,Kennebec Road,352 Kennebec Road,Addington Highlands,,352,8c6a9a02-b716-4755-a675-37351aba6900
+21889,2931,Upper Flinton Road,2931 Upper Flinton Road,Addington Highlands,,2931,930dad03-3863-4dc0-a2de-e0073e63d03c
+21892,45,Spencer Avenue,45 Spencer Avenue,Addington Highlands,,45,09d7f50b-6098-49c8-acdd-53d7856bfc8a
+21893,63,O'Donnell Road,63 O'Donnell Road,Addington Highlands,,63,7dc7d824-e4b7-44f0-b3f6-0cfa3b638167
+21894,15,Eagle Crescent,15 Eagle Crescent,Greater Napanee,,15,7b612289-6bb0-4e29-975e-6f659a3bd479
+21896,14,Eagle Crescent,14 Eagle Crescent,Greater Napanee,,14,991a6541-e0f1-4761-9d35-d8ce2783822a
+21897,20,Bass Crescent,20 Bass Crescent,Greater Napanee,,20,56bf935c-27f1-409a-ae90-c4ad86a8da00
+21898,21,Bass Trail,21 Bass Trail,Greater Napanee,,21,b072cdc3-8e0a-4fac-8f44-e0dc1f0d6996
+21899,34,Loon Drive,34 Loon Drive,Greater Napanee,,34,56ecd43a-7ff4-4724-b646-8dcfbee036c8
+21900,38,Eagle Crescent,38 Eagle Crescent,Greater Napanee,,38,c43aca2a-4e15-4760-a6de-8d17253ef9dd
+21901,37,Eagle Crescent,37 Eagle Crescent,Greater Napanee,,37,24226d91-61a8-4c44-a4ba-244ae70208c9
+21902,6,Bass Lane,6 Bass Lane,Greater Napanee,,6,e017fb16-7362-45d4-b2bb-d0e089d47e01
+21903,4,Center Street,4 Center Street,Greater Napanee,,4,b28df019-5eaf-480a-9625-f68d36373a33
+21904,1,Center Street,1 Center Street,Greater Napanee,,1,181d0bdd-987a-43e8-86de-0a45a69b41f2
+21905,2,Center Street,2 Center Street,Greater Napanee,,2,a94aac42-09f0-4af4-b3d0-d4be8758087c
+21906,5,Center Street,5 Center Street,Greater Napanee,,5,dca80787-f080-4e1d-95ee-c0c2b3fe0fc8
+21908,114,Center Lane,114 Center Lane,Greater Napanee,,114,982be34c-dee0-4add-90e0-34b1cb9b9472
+21910,113,Center Lane,113 Center Lane,Greater Napanee,,113,da3a334d-8ac2-47e0-96db-a906796f21e6
+21911,118,Center Lane,118 Center Lane,Greater Napanee,,118,e9cc5210-7078-4a7c-aa64-daa25fef2a73
+21912,120,Center Lane,120 Center Lane,Greater Napanee,,120,b7398c67-6a09-40a9-b5b1-2ca220709703
+21915,125,Center Lane,125,Greater Napanee,,125,778022ec-7581-4cb5-b6cc-a4f6b46af477
+21916,128,Muskie Crescent,128 Muskie Crescent,Greater Napanee,,128,77a61209-4a9f-49c2-811a-7c43e648e6a1
+21917,130,Muskie Crescent,130 Muskie Crescent,Greater Napanee,,130,96146683-ae65-474e-b6ab-c2ba928fc68b
+21918,138,Muskie Crescent,138 Muskie Crescent,Greater Napanee,,138,08c5c609-a12e-496c-9d6c-fc7c8a6b2b54
+21919,136,Muskie Crescent,136 Muskie Crescent,Greater Napanee,,136,77290c40-b730-410e-9f0e-15660db04042
+21920,145,Muskie Crescent,145 Muskie Crescent,Greater Napanee,,145,b0e0df27-5175-4923-b7d4-68a3ced03319
+21921,153,Muskie Crescent,153 Muskie Crescent,Greater Napanee,,153,c536ee8a-650c-4af8-8c68-b495b0128778
+21923,137,Muskie Crescent,137 Muskie Crescent,Greater Napanee,,137,b68ac09c-e191-43bc-8560-543c79a0278b
+21926,180,Pine Crescent,180 Pine Crescent,Greater Napanee,,180,166d97a2-c819-4f85-a1d8-8fd37ad4902a
+21927,167,Pine Crescent,167 Pine Crescent,Greater Napanee,,167,d805ba0f-e226-436b-b40d-02b1628a11ac
+21928,179,Pine Crescent,179 Pine Crescent,Greater Napanee,,179,5fb3e8b5-ceee-4694-bd9a-87c93fd0d285
+21929,105,Loon Drive,105 Loon Drive,Greater Napanee,,105,eae4a13a-4eab-407b-9b4e-fd20580b395d
+21931,99,Kodiak Road,99 Kodiak Road,Greater Napanee,,99,c7a32ad0-bf7c-4cc7-8ff0-21b0e16f613b
+21932,62,Jay Avenue,62 Jay Avenue,Greater Napanee,,62,d0fd7b04-4af8-47bd-962a-0df3af9f882f

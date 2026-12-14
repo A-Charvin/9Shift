@@ -1,0 +1,152 @@
+{
+  "title": "Portage",
+  "theme": "dark",
+  "palette": "teal",
+  "accent": "#2de0c2",
+  "outlineItems": 4,
+  "canvasNodes": 4,
+  "edges": 3,
+  "hasCanvas": true,
+  "hasOutline": true,
+  "inspectorOpen": false,
+  "inspectorFields": 0,
+  "browseOpen": false,
+  "browseRows": 0,
+  "browsePath": null,
+  "hasBrowseBtn": false,
+  "runHeadline": "4 ran in 999 ms",
+  "runSummary": [
+    "4 ran",
+    "0 cached",
+    "999 ms"
+  ],
+  "runRows": [
+    {
+      "name": "Read CSV",
+      "status": "ran",
+      "meta": "10 rows·723 ms",
+      "message": null
+    },
+    {
+      "name": "Filter Rows",
+      "status": "ran",
+      "meta": "passed 8failed 2·46 ms",
+      "message": null
+    },
+    {
+      "name": "Create Field",
+      "status": "ran",
+      "meta": "8 rows·43 ms",
+      "message": null
+    },
+    {
+      "name": "Write GeoPackage",
+      "status": "ran",
+      "meta": "8 rows·185 ms",
+      "message": null
+    }
+  ],
+  "previewTabs": [
+    {
+      "name": "out 8",
+      "active": "true"
+    }
+  ],
+  "previewHeaders": [
+    "ADDRESS_ID",
+    "HOUSE_NUM",
+    "STREET_NAME",
+    "CITY",
+    "STATE",
+    "LATITUDE",
+    "LONGITUDE",
+    "geometry",
+    "LABEL"
+  ],
+  "previewFirstRow": [
+    [
+      "2",
+      "200",
+      "Main St",
+      "Minneapolis",
+      "MN",
+      "44.98",
+      "-93.27",
+      "Geometry",
+      "200 Main St"
+    ],
+    [
+      "3",
+      "300",
+      "Oak Ave",
+      "Saint Paul",
+      "MN",
+      "44.954",
+      "-93.09",
+      "Geometry",
+      "300 Oak Ave"
+    ],
+    [
+      "5",
+      "500",
+      "Elm St",
+      "Duluth",
+      "MN",
+      "46.787",
+      "-92.1",
+      "Geometry",
+      "500 Elm St"
+    ]
+  ],
+  "previewCaption": "8 rows",
+  "previewBodyRows": 8,
+  "dockedPanels": [
+    "Workflow",
+    "Run"
+  ],
+  "floatingPanels": [],
+  "runPanelBg": "rgb(16, 21, 31)",
+  "canvasBg": "rgb(11, 15, 23)",
+  "runPanelRect": {
+    "x": 0,
+    "y": 510,
+    "w": 1280,
+    "h": 290
+  },
+  "inspectorRect": null,
+  "successColor": "#46d98a",
+  "panelBg": "rgb(16, 21, 31)",
+  "toast": null,
+  "panelLayout": {
+    "outline": {
+      "mode": "docked",
+      "rect": {
+        "x": 74,
+        "y": 92,
+        "w": 300,
+        "h": 460
+      },
+      "z": 1
+    },
+    "inspector": {
+      "mode": "hidden",
+      "rect": {
+        "x": 860,
+        "y": 92,
+        "w": 350,
+        "h": 500
+      },
+      "z": 2
+    },
+    "run": {
+      "mode": "docked",
+      "rect": {
+        "x": 220,
+        "y": 400,
+        "w": 720,
+        "h": 340
+      },
+      "z": 3
+    }
+  }
+}

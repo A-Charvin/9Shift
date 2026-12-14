@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "read1",
+      "type": "read.csv",
+      "params": {
+        "path": "${input_csv}",
+        "x_field": "LONGITUDE",
+        "y_field": "LATITUDE",
+        "source_crs": 4326
+      }
+    },
+    {
+      "id": "parse1",
+      "type": "ng911.parse_address",
+      "params": {
+        "field": "ADDRESS",
+        "drop_source": true
+      }
+    },
+    {
+      "id": "attrs1",
+      "type": "attribute.manage",
+      "params": {
+        "rows": [
+          {
+            "output": "DiscrpAgID",
+            "value": "REPLACE_ME",
+            "type": "varchar"
+          },
+          {
+            "output": "DateUpdate",
+            "value": "1970-01-01",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nguid1",
+      "type": "ng911.nguid",
+      "params": {
+        "field": "ADDRESS_ID",
+        "layer_indicator": "SSAP",
+        "agency_id": "example.gov",
+        "name": "NGUID"
+      }
+    },
+    {
+      "id": "validate1",
+      "type": "validate.attributes",
+      "params": {
+        "rules": [
+          {
+            "fields": [
+              "NGUID"
+            ],
+            "rule": "has_value"
+          },
+          {
+            "fields": [
+              "St_Name"
+            ],
+            "rule": "has_value"
+          },
+          {
+            "fields": [
+              "Add_Number"
+            ],
+            "rule": "has_value"
+          }
+        ]
+      }
+    },
+    {
+      "id": "write1",
+      "type": "write.geopackage",
+      "params": {
+        "path": "${output_gpkg}",
+        "layer_name": "SiteStructureAddressPoint"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "read1",
+      "to": "parse1",
+      "from_port": "out",
+      "to_port": "in"
+    },
+    {
+      "from": "parse1",
+      "to": "attrs1",
+      "from_port": "out",
+      "to_port": "in"
+    },
+    {
+      "from": "attrs1",
+      "to": "nguid1",
+      "from_port": "out",
+      "to_port": "in"
+    },
+    {
+      "from": "nguid1",
+      "to": "validate1",
+      "from_port": "out",
+      "to_port": "in"
+    },
+    {
+      "from": "validate1",
+      "to": "write1",
+      "from_port": "passed",
+      "to_port": "in"
+    }
+  ]
+}

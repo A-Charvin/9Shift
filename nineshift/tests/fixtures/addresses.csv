@@ -1,0 +1,11 @@
+ADDRESS_ID,HOUSE_NUM,STREET_NAME,CITY,STATE,LATITUDE,LONGITUDE
+1,100,,Minneapolis,MN,44.9778,-93.2650
+2,200,Main St,Minneapolis,MN,44.9800,-93.2700
+3,300,Oak Ave,Saint Paul,MN,44.9537,-93.0900
+4,400,,Rochester,MN,44.0121,-92.4802
+5,500,Elm St,Duluth,MN,46.7867,-92.1005
+6,600,Maple Ave,Bloomington,MN,44.8408,-93.3105
+7,700,Cedar Rd,Eden Prairie,MN,44.8547,-93.4708
+8,800,Pine Ln,Plymouth,MN,45.0105,-93.4551
+9,900,Birch Dr,Brooklyn Park,MN,,44.9539
+10,1000,Spruce Way,Woodbury,MN,44.9539,-92.8480

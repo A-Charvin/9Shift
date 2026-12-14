@@ -1,0 +1,51 @@
+# Vertical-slice workflow: read CSV -> filter -> create field -> write GeoPackage.
+#
+# Run with:
+#   uv run nineshift run workflows/vertical_slice.yaml
+#
+# Produces a GeoPackage with 7 rows (10 - 2 blank STREET_NAME - 1 missing
+# LATITUDE), a FULL_ADDRESS field, in EPSG:26915.
+
+nodes:
+  - id: read1
+    type: read.csv
+    params:
+      path: nineshift/tests/fixtures/addresses.csv
+      x_field: LONGITUDE
+      y_field: LATITUDE
+      source_crs: 4326
+
+  - id: filter1
+    type: row.filter
+    params:
+      expression: "STREET_NAME IS NOT NULL AND LATITUDE IS NOT NULL"
+      emit_failed: false
+
+  - id: create1
+    type: attribute.manage
+    params:
+      rows:
+        - output: FULL_ADDRESS
+          value:
+            kind: expression
+            source: "HOUSE_NUM || ' ' || STREET_NAME"
+
+  - id: write1
+    type: write.geopackage
+    params:
+      path: out/vertical_slice.gpkg
+      target_crs: 26915
+
+edges:
+  - from: read1
+    to: filter1
+    from_port: out
+    to_port: in
+  - from: filter1
+    to: create1
+    from_port: passed
+    to_port: in
+  - from: create1
+    to: write1
+    from_port: out
+    to_port: in

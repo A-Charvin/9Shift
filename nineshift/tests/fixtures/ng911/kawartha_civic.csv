@@ -1,0 +1,301 @@
+OBJECTID,AddressID,FullAddress,StreetAddress,StreetNumberPrefix,StreetNumber,StreetNumberSuffix,StreetNumSuffixConcat,UnitNumber,StreetNameFull,StreetNameBody,StreetTypeSuffix,StreetTypeSuffixAbrv,StreetDirectionPrefix,StreetDirectionSuffix,StreetDirectionAbrv,StreetNameAlt,StreetNameAlt2,HwyCountyNum,PlaceName,SingleLowerTier,MultiUnitLot,ARUApproved,StreetParity,Xlong,Ylat,StreetSegmentID
+6803660,23377,"754 Monck Road, Dalton Twp, Kawartha Lakes",754 Monck Road,,754,,754,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,,,,-79.09118986,44.72472887,0
+6803661,13316,"38 Howard Avenue, Lindsay, Kawartha Lakes",38 Howard Avenue,,38,,38,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74960213,44.34974085,0
+6803662,72657,"55 Thomas Drive, Verulam Park, Kawartha Lakes",55 Thomas Drive,,55,,55,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65429372,44.50348972,0
+6803663,100736,"110 Emsley Drive, Lindsay, Kawartha Lakes",110 Emsley Drive,,110,,110,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72537177,44.33566486,0
+6803664,23608,"7158 Sadowa Road, Dalton Twp, Kawartha Lakes",7158 Sadowa Road,,7158,,7158,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,Yes,,,-79.16761758,44.74420998,0
+6803665,18680,"17 Stinsons Bay Road, Verulam Twp, Kawartha Lakes",17 Stinsons Bay Road,,17,,17,,Stinsons Bay Road,Stinsons Bay,Road,Rd,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.62418745,44.52993566,0
+6803666,28618,"750 Black School Road, Mariposa Twp, Kawartha Lakes",750 Black School Road,,750,,750,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.921314,44.37567911,0
+6803667,2523,"7 Lawson Court, Emily Twp, Kawartha Lakes",7 Lawson Court,,7,,7,,Lawson Court,Lawson,Court,Crt,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.4506787,44.3438518,0
+6803668,23898,"73 Truax Street, Lindsay, Kawartha Lakes",73 Truax Street,,73,,73,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72091403,44.3475507,0
+6803669,100420,"142 Sanderson Drive, Lindsay, Kawartha Lakes",142 Sanderson Drive,,142,,142,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76656698,44.36169842,0
+6803670,33742,"34 Miller Road, Fenelon Twp, Kawartha Lakes",34 Miller Road,,34,,34,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76979887,44.56569379,0
+6803671,34025,"8 Avoline Boulevard, Fenelon Twp, Kawartha Lakes",8 Avoline Boulevard,,8,,8,,Avoline Boulevard,Avoline,Boulevard,Blvd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75589749,44.53266435,0
+6803672,7291,"5 Longfield Drive, Bethany, Kawartha Lakes",5 Longfield Drive,,5,,5,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57525794,44.18145226,0
+6803673,39412,"5926 Highway 35, Somerville Twp, Kawartha Lakes",5926 Highway 35,,5926,,5926,,Highway 35,35,Highway,Hwy,,,,,,35,Somerville Twp,Kawartha Lakes,,,,-78.78856527,44.59401605,0
+6803674,12680,"25 Birch Court, Lindsay, Kawartha Lakes",25 Birch Court,,25,,25,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75677224,44.36026257,0
+6803675,39068,"186 Moorings Drive, Somerville Twp, Kawartha Lakes",186 Moorings Drive,,186,,186,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75484516,44.58653419,0
+6803676,7821,"531 Chipmunk Road, Manvers Twp, Kawartha Lakes",531 Chipmunk Road,,531,,531,,Chipmunk Road,Chipmunk,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.69725846,44.22866651,0
+6803677,100737,"112 Emsley Drive, Lindsay, Kawartha Lakes",112 Emsley Drive,,112,,112,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72534803,44.33561215,0
+6803678,23609,"7180 Sadowa Road, Dalton Twp, Kawartha Lakes",7180 Sadowa Road,,7180,,7180,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,Yes,,,-79.16920416,44.74664168,0
+6803679,13317,"4 Howard Avenue, Lindsay, Kawartha Lakes",4 Howard Avenue,,4,,4,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74794156,44.35013041,0
+6803680,2524,"9 Lawson Court, Emily Twp, Kawartha Lakes",9 Lawson Court,,9,,9,,Lawson Court,Lawson,Court,Crt,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45108294,44.34372042,0
+6803681,39069,"188 Moorings Drive, Somerville Twp, Kawartha Lakes",188 Moorings Drive,,188,,188,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75503544,44.58635463,0
+6803682,23899,"40 Truax Street, Lindsay, Kawartha Lakes",40 Truax Street,,40,,40,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72097528,44.34908952,0
+6803683,18681,"6 Graham Drive, Verulam Twp, Kawartha Lakes",6 Graham Drive,,6,,6,,Graham Drive,Graham,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.62370681,44.53004416,0
+6803684,34026,"10 Avoline Boulevard, Fenelon Twp, Kawartha Lakes",10 Avoline Boulevard,,10,,10,,Avoline Boulevard,Avoline,Boulevard,Blvd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.7561244,44.53288397,0
+6803685,7292,"9 Longfield Drive, Bethany, Kawartha Lakes",9 Longfield Drive,,9,,9,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57537969,44.18174234,0
+6803686,28619,"775 Peniel Road, Mariposa Twp, Kawartha Lakes",775 Peniel Road,,775,,775,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.91342539,44.36564626,0
+6803687,72658,"57 Thomas Drive, Verulam Park, Kawartha Lakes",57 Thomas Drive,,57,,57,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65456286,44.50342576,0
+6803688,33743,"36 Miller Road, Fenelon Twp, Kawartha Lakes",36 Miller Road,,36,,36,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76964671,44.56604206,0
+6803689,7822,"593 Pigeon Creek Road, Manvers Twp, Kawartha Lakes",593 Pigeon Creek Road,,593,,593,,Pigeon Creek Road,Pigeon Creek,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.69092241,44.22221896,0
+6803690,12681,"29 Birch Court, Lindsay, Kawartha Lakes",29 Birch Court,,29,,29,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75691219,44.3601392,0
+6803691,39413,"140 Suggitt Road, Somerville Twp, Kawartha Lakes",140 Suggitt Road,,140,,140,,Suggitt Road,Suggitt,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.77190735,44.59884216,0
+6803692,100738,"114 Emsley Drive, Lindsay, Kawartha Lakes",114 Emsley Drive,,114,,114,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72532761,44.33556283,0
+6803693,100421,"144 Sanderson Drive, Lindsay, Kawartha Lakes",144 Sanderson Drive,,144,,144,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76658153,44.36155785,0
+6803694,23378,"61 Dartmoor Road, Dalton Twp, Kawartha Lakes",61 Dartmoor Road,,61,,61,,Dartmoor Road,Dartmoor,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.09594916,44.71408438,0
+6803695,23610,"7246 Sadowa Road, Dalton Twp, Kawartha Lakes",7246 Sadowa Road,,7246,,7246,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,,,,-79.1688142,44.74901772,0
+6803696,13318,"40 Howard Avenue, Lindsay, Kawartha Lakes",40 Howard Avenue,,40,,40,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74966187,44.34972926,0
+6803697,2525,"11 Lawson Court, Emily Twp, Kawartha Lakes",11 Lawson Court,,11,,11,,Lawson Court,Lawson,Court,Crt,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45144605,44.34352953,0
+6803698,39070,"192 Moorings Drive, Somerville Twp, Kawartha Lakes",192 Moorings Drive,,192,,192,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75524745,44.58615459,0
+6803699,23900,"42 Truax Street, Lindsay, Kawartha Lakes",42 Truax Street,,42,,42,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72092788,44.34897772,0
+6803700,39071,"196 Moorings Drive, Somerville Twp, Kawartha Lakes",196 Moorings Drive,,196,,196,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75538032,44.58591717,0
+6803701,18682,"18 Graham Drive, Verulam Twp, Kawartha Lakes",18 Graham Drive,,18,,18,,Graham Drive,Graham,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.62321888,44.53015811,0
+6803702,72659,"59 Thomas Drive, Verulam Park, Kawartha Lakes",59 Thomas Drive,,59,,59,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65483051,44.50334567,0
+6803703,34027,"217 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",217 Kawartha Lakes Road 8,,217,,217,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.75636127,44.53205701,0
+6803704,7293,"15 Longfield Drive, Bethany, Kawartha Lakes",15 Longfield Drive,,15,,15,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57479089,44.18172565,0
+6803705,34028,"9 Avoline Boulevard, Fenelon Twp, Kawartha Lakes",9 Avoline Boulevard,,9,,9,,Avoline Boulevard,Avoline,Boulevard,Blvd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75686708,44.53240076,0
+6803706,23379,"73 Dartmoor Road, Dalton Twp, Kawartha Lakes",73 Dartmoor Road,,73,,73,,Dartmoor Road,Dartmoor,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.09480734,44.71442171,0
+6803707,100422,"146 Sanderson Drive, Lindsay, Kawartha Lakes",146 Sanderson Drive,,146,,146,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76657483,44.36145365,0
+6803708,13319,"42 Howard Avenue, Lindsay, Kawartha Lakes",42 Howard Avenue,,42,,42,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74990103,44.34969947,0
+6803709,33744,"40 Miller Road, Fenelon Twp, Kawartha Lakes",40 Miller Road,,40,,40,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76941759,44.56622035,0
+6803710,100739,"116 Emsley Drive, Lindsay, Kawartha Lakes",116 Emsley Drive,,116,,116,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7253098,44.33550681,0
+6803711,23611,"25 Kett Road, Dalton Twp, Kawartha Lakes",25 Kett Road,,25,,25,,Kett Road,Kett,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.1718808,44.75142555,0
+6803712,2526,"20 Scenic Hill Road, Emily Twp, Kawartha Lakes",20 Scenic Hill Road,,20,,20,,Scenic Hill Road,Scenic Hill,Road,Rd,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45054053,44.34456809,0
+6803713,23901,"44 Truax Street, Lindsay, Kawartha Lakes",44 Truax Street,,44,,44,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72087981,44.34887529,0
+6803714,28620,"826 Black School Road, Mariposa Twp, Kawartha Lakes",826 Black School Road,,826,,826,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.911895,44.37733136,0
+6803715,39072,"198 Moorings Drive, Somerville Twp, Kawartha Lakes",198 Moorings Drive,,198,,198,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75549031,44.58569723,0
+6803716,18683,"25 Stinsons Bay Road, Verulam Twp, Kawartha Lakes",25 Stinsons Bay Road,,25,,25,,Stinsons Bay Road,Stinsons Bay,Road,Rd,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.62377356,44.52932754,0
+6803717,72660,"63 Thomas Drive, Verulam Park, Kawartha Lakes",63 Thomas Drive,,63,,63,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65533241,44.50343935,0
+6803718,39414,"14 Antler Trail, Somerville Twp, Kawartha Lakes",14 Antler Trail,,14,,14,,Antler Trail,Antler,Trail,Trl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79533631,44.59451609,0
+6803719,12682,"33 Birch Court, Lindsay, Kawartha Lakes",33 Birch Court,,33,,33,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75716438,44.3600967,0
+6803720,7823,"539 Chipmunk Road, Manvers Twp, Kawartha Lakes",539 Chipmunk Road,,539,,539,,Chipmunk Road,Chipmunk,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.69334313,44.23033703,0
+6803721,7294,"17 Longfield Drive, Bethany, Kawartha Lakes",17 Longfield Drive,,17,,17,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57443207,44.18180936,0
+6803722,34029,"11 Avoline Boulevard, Fenelon Twp, Kawartha Lakes",11 Avoline Boulevard,,11,,11,,Avoline Boulevard,Avoline,Boulevard,Blvd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75706269,44.53254272,0
+6803723,100423,"148 Sanderson Drive, Lindsay, Kawartha Lakes",148 Sanderson Drive,,148,,148,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7665619,44.36135747,0
+6803724,100424,"150 Sanderson Drive, Lindsay, Kawartha Lakes",150 Sanderson Drive,,150,,150,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76655968,44.36125811,0
+6803725,33745,"42 Miller Road, Fenelon Twp, Kawartha Lakes",42 Miller Road,,42,,42,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76932156,44.5663811,0
+6803726,100740,"118 Emsley Drive, Lindsay, Kawartha Lakes",118 Emsley Drive,,118,,118,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72528466,44.33545824,0
+6803727,13320,"44 Howard Avenue, Lindsay, Kawartha Lakes",44 Howard Avenue,,44,,44,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74994709,44.34970661,0
+6803728,23380,"59 Dartmoor Road, Dalton Twp, Kawartha Lakes",59 Dartmoor Road,,59,,59,,Dartmoor Road,Dartmoor,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.09809543,44.71420587,0
+6803729,28621,"808 Black School Road, Mariposa Twp, Kawartha Lakes",808 Black School Road,,808,,808,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.91475299,44.37726176,0
+6803730,23902,"46 Truax Street, Lindsay, Kawartha Lakes",46 Truax Street,,46,,46,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72083174,44.34877285,0
+6803731,72661,"65 Thomas Drive, Verulam Park, Kawartha Lakes",65 Thomas Drive,,65,,65,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65515316,44.50308781,0
+6803732,2527,"14 Lawson Court, Emily Twp, Kawartha Lakes",14 Lawson Court,,14,,14,,Lawson Court,Lawson,Court,Crt,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45196373,44.34414792,0
+6803733,39073,"200 Moorings Drive, Somerville Twp, Kawartha Lakes",200 Moorings Drive,,200,,200,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75563125,44.58548233,0
+6803734,18684,"1480 Kawartha Lakes Road 8, Verulam Twp, Kawartha Lakes",1480 Kawartha Lakes Road 8,,1480,,1480,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Verulam Twp,Kawartha Lakes,,,,-78.62147159,44.52792998,0
+6803735,7824,"624 Golf Course Road, Manvers Twp, Kawartha Lakes",624 Golf Course Road,,624,,624,,Golf Course Road,Golf Course,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.69158187,44.23326398,0
+6803736,12683,"37 Birch Court, Lindsay, Kawartha Lakes",37 Birch Court,,37,,37,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7572149,44.36030941,0
+6803737,39415,"12 Antler Trail, Somerville Twp, Kawartha Lakes",12 Antler Trail,,12,,12,,Antler Trail,Antler,Trail,Trl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79539352,44.59489642,0
+6803738,7295,"19 Longfield Drive, Bethany, Kawartha Lakes",19 Longfield Drive,,19,,19,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57407235,44.18189329,0
+6803739,34030,"215 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",215 Kawartha Lakes Road 8,,215,,215,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.7568598,44.53192542,0
+6803740,7296,"21 Longfield Drive, Bethany, Kawartha Lakes",21 Longfield Drive,,21,,21,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57371286,44.18197619,0
+6803741,23612,"7256 Sadowa Road, Dalton Twp, Kawartha Lakes",7256 Sadowa Road,,7256,,7256,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,,,,-79.16961815,44.75058423,0
+6803742,13321,"46 Howard Avenue, Lindsay, Kawartha Lakes",46 Howard Avenue,,46,,46,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.75003817,44.34974789,0
+6803743,23381,"986 Lake Dalrymple Road, Dalton Twp, Kawartha Lakes",986 Lake Dalrymple Road,,986,,986,,Lake Dalrymple Road,Lake Dalrymple,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.10707508,44.7199993,0
+6803744,33746,"44 Miller Road, Fenelon Twp, Kawartha Lakes",44 Miller Road,,44,,44,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76917586,44.56655431,0
+6803745,100741,"120 Emsley Drive, Lindsay, Kawartha Lakes",120 Emsley Drive,,120,,120,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72526424,44.33540891,0
+6803746,100425,"152 Sanderson Drive, Lindsay, Kawartha Lakes",152 Sanderson Drive,,152,,152,,Sanderson Drive,Sanderson,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76655672,44.36115073,0
+6803747,18685,"1482 Kawartha Lakes Road 8, Verulam Twp, Kawartha Lakes",1482 Kawartha Lakes Road 8,,1482,,1482,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Verulam Twp,Kawartha Lakes,,,,-78.62187133,44.52998416,0
+6803748,39074,"202 Moorings Drive, Somerville Twp, Kawartha Lakes",202 Moorings Drive,,202,,202,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75576278,44.58522652,0
+6803749,23903,"48 Truax Street, Lindsay, Kawartha Lakes",48 Truax Street,,48,,48,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72078367,44.34867041,0
+6803750,2528,"14 Scenic Hill Road, Emily Twp, Kawartha Lakes",14 Scenic Hill Road,,14,,14,,Scenic Hill Road,Scenic Hill,Road,Rd,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45109043,44.34523793,0
+6803751,72662,"67 Thomas Drive, Verulam Park, Kawartha Lakes",67 Thomas Drive,,67,,67,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65592875,44.50321794,0
+6803752,28622,"823 Peniel Road, Mariposa Twp, Kawartha Lakes",823 Peniel Road,,823,,823,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.90814639,44.36668913,0
+6803753,34031,"4 Aneva Court, Fenelon Twp, Kawartha Lakes",4 Aneva Court,,4,,4,,Aneva Court,Aneva,Court,Crt,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75705346,44.53178196,0
+6803754,7297,"23 Longfield Drive, Bethany, Kawartha Lakes",23 Longfield Drive,,23,,23,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57321856,44.18202805,0
+6803755,23613,"220 Morton Lane, Dalton Twp, Kawartha Lakes",220 Morton Lane,,220,,220,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.14144048,44.76959711,0
+6803756,39416,"47 Toxteth Lane, Somerville Twp, Kawartha Lakes",47 Toxteth Lane,,47,,47,,Toxteth Lane,Toxteth,Lane,Lane,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79562326,44.59549946,0
+6803757,12684,"39 Birch Court, Lindsay, Kawartha Lakes",39 Birch Court,,39,,39,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75727939,44.36045013,0
+6803758,7825,"1818 Highway 35, Manvers Twp, Kawartha Lakes",1818 Highway 35,,1818,,1818,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68474177,44.22867918,0
+6803759,13322,"48 Howard Avenue, Lindsay, Kawartha Lakes",48 Howard Avenue,,48,,48,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.75007812,44.34976322,0
+6803760,23382,"22 Watt Lane, Dalton Twp, Kawartha Lakes",22 Watt Lane,,22,,22,,Watt Lane,Watt ,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.1153211,44.71797151,0
+6803761,33747,"46 Miller Road, Fenelon Twp, Kawartha Lakes",46 Miller Road,,46,,46,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76905522,44.56672107,0
+6803762,100742,"122 Emsley Drive, Lindsay, Kawartha Lakes",122 Emsley Drive,,122,,122,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7252372,44.33534849,0
+6803763,100426,"11 Debois Street, Lindsay, Kawartha Lakes",11 Debois Street,,11,,11,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76636604,44.36096354,0
+6803764,72663,"69 Thomas Drive, Verulam Park, Kawartha Lakes",69 Thomas Drive,,69,,69,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65628867,44.50312187,0
+6803765,28623,"881 Peniel Road, Mariposa Twp, Kawartha Lakes",881 Peniel Road,,881,,881,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.90033729,44.36848522,0
+6803766,23904,"50 Truax Street, Lindsay, Kawartha Lakes",50 Truax Street,,50,,50,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7207356,44.34856798,0
+6803767,34032,"10 Aneva Court, Fenelon Twp, Kawartha Lakes",10 Aneva Court,,10,,10,,Aneva Court,Aneva,Court,Crt,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75747308,44.53215175,0
+6803768,18686,"1484 Kawartha Lakes Road 8, Verulam Twp, Kawartha Lakes",1484 Kawartha Lakes Road 8,,1484,,1484,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Verulam Twp,Kawartha Lakes,,,,-78.62077453,44.53056655,0
+6803769,13323,"6 Howard Avenue, Lindsay, Kawartha Lakes",6 Howard Avenue,,6,,6,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74803518,44.35010525,0
+6803770,33748,"48 Miller Road, Fenelon Twp, Kawartha Lakes",48 Miller Road,,48,,48,,Miller Road,Miller,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.76883272,44.56692508,0
+6803771,2529,"33 Chemongview Street, Emily Twp, Kawartha Lakes",33 Chemongview Street,,33,,33,,Chemongview Street,Chemongview,Street,St,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45406596,44.34372092,0
+6803772,77876,"98 Morton Lane, Dalton Twp, Kawartha Lakes",98 Morton Lane,,98,,98,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,Yes,,,-79.1441603,44.76060431,0
+6803773,100427,"9 Debois Street, Lindsay, Kawartha Lakes",9 Debois Street,,9,,9,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76649811,44.36094797,0
+6803774,100743,"1 Puffer Drive, Lindsay, Kawartha Lakes",1 Puffer Drive,,1,,1,,Puffer Drive,Puffer,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72510937,44.33646182,0
+6803775,23383,"29 Watt Lane, Dalton Twp, Kawartha Lakes",29 Watt Lane,,29,,29,,Watt Lane,Watt ,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.11702385,44.71788407,0
+6803776,72664,"75 Thomas Drive, Verulam Park, Kawartha Lakes",75 Thomas Drive,,75,,75,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.6567564,44.50300049,0
+6803777,7298,"25 Longfield Drive, Bethany, Kawartha Lakes",25 Longfield Drive,,25,,25,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57278275,44.18227274,0
+6803778,39075,"158 Moorings Drive, Somerville Twp, Kawartha Lakes",158 Moorings Drive,,158,,158,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75443726,44.58894046,0
+6803779,28624,"951 Peniel Road, Mariposa Twp, Kawartha Lakes",951 Peniel Road,,951,,951,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.89223348,44.37027318,0
+6803780,23905,"52 Truax Street, Lindsay, Kawartha Lakes",52 Truax Street,,52,,52,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72068753,44.34846554,0
+6803781,34033,"13 Aneva Court, Fenelon Twp, Kawartha Lakes",13 Aneva Court,,13,,13,,Aneva Court,Aneva,Court,Crt,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75843895,44.53190843,0
+6803782,18687,"26 Verulam Drive, Verulam Twp, Kawartha Lakes",26 Verulam Drive,,26,,26,,Verulam Drive,Verulam,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.61855516,44.53106109,0
+6803783,13324,"8 Howard Avenue, Lindsay, Kawartha Lakes",8 Howard Avenue,,8,,8,,Howard Avenue,Howard,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,Yes,,,-78.74808766,44.35009589,0
+6803784,2530,"35 Chemongview Street, Emily Twp, Kawartha Lakes",35 Chemongview Street,,35,,35,,Chemongview Street,Chemongview,Street,St,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45444153,44.34367374,0
+6803785,23616,"138 Morton Lane, Dalton Twp, Kawartha Lakes",138 Morton Lane,,138,,138,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.14559769,44.7640802,0
+6803786,7826,"1834 Highway 35, Manvers Twp, Kawartha Lakes",1834 Highway 35,,1834,,1834,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68547552,44.22999359,0
+6803787,12685,"41 Birch Court, Lindsay, Kawartha Lakes",41 Birch Court,,41,,41,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75733911,44.36058042,0
+6803788,39417,"49 Toxteth Lane, Somerville Twp, Kawartha Lakes",49 Toxteth Lane,,49,,49,,Toxteth Lane,Toxteth,Lane,Lane,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79622357,44.5954807,0
+6803789,100428,"7 Debois Street, Lindsay, Kawartha Lakes",7 Debois Street,,7,,7,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76662435,44.36094021,0
+6803790,100744,"3 Puffer Drive, Lindsay, Kawartha Lakes",3 Puffer Drive,,3,,3,,Puffer Drive,Puffer,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7249482,44.33647508,0
+6803791,23384,"26 Watt Lane, Dalton Twp, Kawartha Lakes",26 Watt Lane,,26,,26,,Watt Lane,Watt ,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.11829126,44.71752629,0
+6803792,18395,"73 Thomas Drive, Verulam Park, Kawartha Lakes",73 Thomas Drive,,73,,73,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65656837,44.50268752,0
+6803793,7299,"27 Longfield Drive, Bethany, Kawartha Lakes",27 Longfield Drive,,27,,27,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57294826,44.18269951,0
+6803794,39076,"2 Hemminger Place, Somerville Twp, Kawartha Lakes",2 Hemminger Place,,2,,2,,Hemminger Place,Hemminger,Place,Pl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75476534,44.58899382,0
+6803795,28625,"929 Peniel Road, Mariposa Twp, Kawartha Lakes",929 Peniel Road,,929,,929,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.89508562,44.36878807,0
+6803796,23906,"54 Truax Street, Lindsay, Kawartha Lakes",54 Truax Street,,54,,54,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72063946,44.3483631,0
+6803797,34034,"11 Aneva Court, Fenelon Twp, Kawartha Lakes",11 Aneva Court,,11,,11,,Aneva Court,Aneva,Court,Crt,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75837896,44.53135219,0
+6803798,18688,"32 Verulam Drive, Verulam Twp, Kawartha Lakes",32 Verulam Drive,,32,,32,,Verulam Drive,Verulam,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.61906356,44.53057469,0
+6803799,13325,"85 Cook Street, Lindsay, Kawartha Lakes",85 Cook Street,,85,,85,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75316268,44.33416936,0
+6803800,33749,"192 Wrenhaven Road, Fenelon Twp, Kawartha Lakes",192 Wrenhaven Road,,192,,192,,Wrenhaven Road,Wrenhaven,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77206221,44.56253931,0
+6803801,2531,"37 Chemongview Street, Emily Twp, Kawartha Lakes",37 Chemongview Street,,37,,37,,Chemongview Street,Chemongview,Street,St,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45483378,44.34364971,0
+6803802,23385,"87 Hills Road, Dalton Twp, Kawartha Lakes",87 Hills Road,,87,,87,,Hills Road,Hills Road,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.12485021,44.71176661,0
+6803803,100745,"5 Puffer Drive, Lindsay, Kawartha Lakes",5 Puffer Drive,,5,,5,,Puffer Drive,Puffer,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72479348,44.33646994,0
+6803804,100429,"5 Debois Street, Lindsay, Kawartha Lakes",5 Debois Street,,5,,5,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76676198,44.36093212,0
+6803805,23907,"56 Truax Street, Lindsay, Kawartha Lakes",56 Truax Street,,56,,56,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72059139,44.34826067,0
+6803806,28626,"990 Black School Road, Mariposa Twp, Kawartha Lakes",990 Black School Road,,990,,990,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.89335316,44.3815232,0
+6803807,13326,"87 Cook Street, Lindsay, Kawartha Lakes",87 Cook Street,,87,,87,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75329651,44.33409994,0
+6803808,39077,"4 Hemminger Place, Somerville Twp, Kawartha Lakes",4 Hemminger Place,,4,,4,,Hemminger Place,Hemminger,Place,Pl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75507772,44.58898929,0
+6803809,34035,"7 Aneva Court, Fenelon Twp, Kawartha Lakes",7 Aneva Court,,7,,7,,Aneva Court,Aneva,Court,Crt,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.75736093,44.53147169,0
+6803810,7300,"29 Longfield Drive, Bethany, Kawartha Lakes",29 Longfield Drive,,29,,29,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57314041,44.18297483,0
+6803811,18689,"26 Country Club Drive, Verulam Twp, Kawartha Lakes",26 Country Club Drive,,26,,26,,Country Club Drive,Country Club,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.61561669,44.53102496,0
+6803812,18396,"71 Thomas Drive, Verulam Park, Kawartha Lakes",71 Thomas Drive,,71,,71,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.6560158,44.50243008,0
+6803813,34036,"203 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",203 Kawartha Lakes Road 8,,203,,203,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.75760258,44.5312436,0
+6803814,13327,"89 Cook Street, Lindsay, Kawartha Lakes",89 Cook Street,,89,,89,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75342829,44.33402797,0
+6803815,7301,"31 Longfield Drive, Bethany, Kawartha Lakes",31 Longfield Drive,,31,,31,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57325952,44.18323305,0
+6803816,39078,"6 Hemminger Place, Somerville Twp, Kawartha Lakes",6 Hemminger Place,,6,,6,,Hemminger Place,Hemminger,Place,Pl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75531262,44.58885387,0
+6803817,23617,"137 Morton Lane, Dalton Twp, Kawartha Lakes",137 Morton Lane,,137,,137,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.14675117,44.76400974,0
+6803818,33750,"168 Lakebreeze Road, Fenelon Twp, Kawartha Lakes",168 Lakebreeze Road,,168,,168,,Lakebreeze Road,Lakebreeze,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77429131,44.5586258,0
+6803819,2532,"39 Chemongview Street, Emily Twp, Kawartha Lakes",39 Chemongview Street,,39,,39,,Chemongview Street,Chemongview,Street,St,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.4552118,44.34358377,0
+6803820,23386,"125 Hills Road, Dalton Twp, Kawartha Lakes",125 Hills Road,,125,,125,,Hills Road,Hills Road,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.12743001,44.70676353,0
+6803821,100746,"7 Puffer Drive, Lindsay, Kawartha Lakes",7 Puffer Drive,,7,,7,,Puffer Drive,Puffer,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72463614,44.33645857,0
+6803822,100430,"3 Debois Street, Lindsay, Kawartha Lakes",3 Debois Street,,3,,3,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76688828,44.36092472,0
+6803823,23908,"58 Truax Street, Lindsay, Kawartha Lakes",58 Truax Street,,58,,58,,Truax Street,Truax,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72053359,44.34815199,0
+6803824,28627,"1000 Black School Road, Mariposa Twp, Kawartha Lakes",1000 Black School Road,,1000,,1000,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.89273822,44.38174329,0
+6803825,39418,"53 Toxteth Lane, Somerville Twp, Kawartha Lakes",53 Toxteth Lane,,53,,53,,Toxteth Lane,Toxteth,Lane,Lane,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79645047,44.59559409,0
+6803826,12686,"43 Birch Court, Lindsay, Kawartha Lakes",43 Birch Court,,43,,43,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75739794,44.36070696,0
+6803827,18690,"18 East Beehive Road, Verulam Twp, Kawartha Lakes",18 East Beehive Road,,18,,18,,East Beehive Road,East Beehive,Road,Rd,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60819383,44.53356872,0
+6803828,7827,"1830 Highway 35, Manvers Twp, Kawartha Lakes",1830 Highway 35,,1830,,1830,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68518515,44.22943019,0
+6803829,34037,"199 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",199 Kawartha Lakes Road 8,,199,,199,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.75787045,44.53097267,0
+6803830,34038,"197 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",197 Kawartha Lakes Road 8,,197,,197,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.75809481,44.53074656,0
+6803831,7302,"33 Longfield Drive, Bethany, Kawartha Lakes",33 Longfield Drive,,33,,33,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57337732,44.18348842,0
+6803832,101243,"129 Morton Lane, Dalton Twp, Kawartha Lakes",129 Morton Lane,,129,,129,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,Yes,Yes,,-79.14663592,44.763086,0
+6803833,18397,"73 Thomas Drive, Verulam Park, Kawartha Lakes",73 Thomas Drive,,73,,73,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65599749,44.50278378,0
+6803834,33751,"166 Lakebreeze Road, Fenelon Twp, Kawartha Lakes",166 Lakebreeze Road,,166,,166,,Lakebreeze Road,Lakebreeze,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77419771,44.55842068,0
+6803835,13328,"91 Cook Street, Lindsay, Kawartha Lakes",91 Cook Street,,91,,91,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7535669,44.33394378,0
+6803836,100431,"1 Debois Street, Lindsay, Kawartha Lakes",1 Debois Street,,1,,1,,Debois Street,Debois,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76704432,44.36093178,0
+6803837,100747,"29 Emsley Drive, Lindsay, Kawartha Lakes",29 Emsley Drive,,29,,29,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72433845,44.33646066,0
+6803838,23387,"101 Hills Road, Dalton Twp, Kawartha Lakes",101 Hills Road,,101,,101,,Hills Road,Hills Road,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.12807764,44.70814846,0
+6803839,28628,"993 Peniel Road, Mariposa Twp, Kawartha Lakes",993 Peniel Road,,993,,993,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.88787829,44.37226498,0
+6803840,18691,"24 East Beehive Road, Verulam Twp, Kawartha Lakes",24 East Beehive Road,,24,,24,,East Beehive Road,East Beehive,Road,Rd,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60799233,44.53314275,0
+6803841,23909,"29 Gunsolus Road, Lindsay, Kawartha Lakes",29 Gunsolus Road,,29,,29,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72061417,44.34917556,0
+6803842,2533,"43 Chemongview Street, Emily Twp, Kawartha Lakes",43 Chemongview Street,,43,,43,,Chemongview Street,Chemongview,Street,St,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.45560681,44.34356814,0
+6803843,7828,"1808 Highway 35, Manvers Twp, Kawartha Lakes",1808 Highway 35,,1808,,1808,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68371075,44.2268265,0
+6803844,12687,"47 Birch Court, Lindsay, Kawartha Lakes",47 Birch Court,,47,,47,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75745986,44.36084388,0
+6803845,39419,"55 Toxteth Lane, Somerville Twp, Kawartha Lakes",55 Toxteth Lane,,55,,55,,Toxteth Lane,Toxteth,Lane,Lane,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79659959,44.59574512,0
+6803846,34039,"183 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",183 Kawartha Lakes Road 8,,183,,183,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,Yes,,,-78.7596576,44.52964073,0
+6803847,23619,"143 Morton Lane, Dalton Twp, Kawartha Lakes",143 Morton Lane,,143,,143,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,Yes,,,-79.14686422,44.76568037,0
+6803848,18398,"60 Thomas Drive, Verulam Park, Kawartha Lakes",60 Thomas Drive,,60,,60,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.6550301,44.50407491,0
+6803849,13329,"93 Cook Street, Lindsay, Kawartha Lakes",93 Cook Street,,93,,93,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75369398,44.33388259,0
+6803850,33752,"164 Lakebreeze Road, Fenelon Twp, Kawartha Lakes",164 Lakebreeze Road,,164,,164,,Lakebreeze Road,Lakebreeze,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.7740883,44.55809086,0
+6803851,7303,"35 Longfield Drive, Bethany, Kawartha Lakes",35 Longfield Drive,,35,,35,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57349338,44.18374504,0
+6803852,23388,"92 Hills Road, Dalton Twp, Kawartha Lakes",92 Hills Road,,92,,92,,Hills Road,Hills Road,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.13241834,44.70941767,0
+6803853,39079,"8 Hemminger Place, Somerville Twp, Kawartha Lakes",8 Hemminger Place,,8,,8,,Hemminger Place,Hemminger,Place,Pl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75539593,44.58866375,0
+6803854,100748,"31 Emsley Drive, Lindsay, Kawartha Lakes",31 Emsley Drive,,31,,31,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72430559,44.33658567,0
+6803855,28629,"1029 Peniel Road, Mariposa Twp, Kawartha Lakes",1029 Peniel Road,,1029,,1029,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.88388917,44.37446405,0
+6803856,100432,"120 McKay Avenue, Lindsay, Kawartha Lakes",120 McKay Avenue,,120,,120,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76697383,44.36112505,0
+6803857,2534,"21 Ryan Road, Emily Twp, Kawartha Lakes",21 Ryan Road,,21,,21,,Ryan Road,Ryan,Road,Rd,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.53264095,44.34968435,0
+6803858,23910,"31 Gunsolus Road, Lindsay, Kawartha Lakes",31 Gunsolus Road,,31,,31,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72055701,44.34906733,0
+6803859,18692,"28 East Beehive Road, Verulam Twp, Kawartha Lakes",28 East Beehive Road,,28,,28,,East Beehive Road,East Beehive,Road,Rd,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60778927,44.53271348,0
+6803860,39420,"57 Toxteth Lane, Somerville Twp, Kawartha Lakes",57 Toxteth Lane,,57,,57,,Toxteth Lane,Toxteth,Lane,Lane,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79674779,44.59588814,0
+6803861,12688,"49 Birch Court, Lindsay, Kawartha Lakes",49 Birch Court,,49,,49,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75752419,44.36098425,0
+6803862,7829,"1812 Highway 35, Manvers Twp, Kawartha Lakes",1812 Highway 35,,1812,,1812,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68436661,44.22797592,0
+6803863,34040,"187 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",187 Kawartha Lakes Road 8,,187,,187,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,Yes,,,-78.75924394,44.53008094,0
+6803864,23620,"51 Morton Lane, Dalton Twp, Kawartha Lakes",51 Morton Lane,,51,,51,,Morton Lane,Morton,Lane,Lane,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.14963857,44.75969755,0
+6803865,18399,"78 Thomas Drive, Verulam Park, Kawartha Lakes",78 Thomas Drive,,78,,78,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65737119,44.50359185,0
+6803866,13330,"95 Cook Street, Lindsay, Kawartha Lakes",95 Cook Street,,95,,95,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75385122,44.33381243,0
+6803867,33753,"86 Finch Street, Fenelon Twp, Kawartha Lakes",86 Finch Street,,86,,86,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77442948,44.55749248,0
+6803868,7304,"22 Longfield Drive, Bethany, Kawartha Lakes",22 Longfield Drive,,22,,22,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57396562,44.18277568,0
+6803869,23389,"36 Hills Road, Dalton Twp, Kawartha Lakes",36 Hills Road,,36,,36,,Hills Road,Hills Road,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.13245825,44.71380155,0
+6803870,7305,"20 Longfield Drive, Bethany, Kawartha Lakes",20 Longfield Drive,,20,,20,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57432721,44.18268858,0
+6803871,39080,"10 Hemminger Place, Somerville Twp, Kawartha Lakes",10 Hemminger Place,,10,,10,,Hemminger Place,Hemminger,Place,Pl,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75525227,44.58846671,0
+6803872,23911,"33 Gunsolus Road, Lindsay, Kawartha Lakes",33 Gunsolus Road,,33,,33,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72050894,44.3489649,0
+6803873,18693,"49 Stanley Drive, Verulam Twp, Kawartha Lakes",49 Stanley Drive,,49,,49,,Stanley Drive,Stanley,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60760383,44.53229476,0
+6803874,23912,"35 Gunsolus Road, Lindsay, Kawartha Lakes",35 Gunsolus Road,,35,,35,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72046087,44.34886246,0
+6803875,28630,"1026 Black School Road, Mariposa Twp, Kawartha Lakes",1026 Black School Road,,1026,,1026,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.88918344,44.38252662,0
+6803876,34041,"192 Kawartha Lakes Road 8, Fenelon Twp, Kawartha Lakes",192 Kawartha Lakes Road 8,,192,,192,,Kawartha Lakes Road 8,8,Road,Rd,,,,,,8,Fenelon Twp,Kawartha Lakes,,,,-78.75723136,44.52994632,0
+6803877,2535,"23 Ryan Road, Emily Twp, Kawartha Lakes",23 Ryan Road,,23,,23,,Ryan Road,Ryan,Road,Rd,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.53259658,44.35021702,0
+6803878,13331,"97 Cook Street, Lindsay, Kawartha Lakes",97 Cook Street,,97,,97,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75400684,44.3337416,0
+6803879,18400,"25 Thomas Drive, Verulam Park, Kawartha Lakes",25 Thomas Drive,,25,,25,,Thomas Drive,Thomas,Drive,Dr,,,,,,,Verulam Park,Kawartha Lakes,,,,-78.65030591,44.50384824,0
+6803880,33754,"88 Finch Street, Fenelon Twp, Kawartha Lakes",88 Finch Street,,88,,88,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77531261,44.55748853,0
+6803881,23621,"7593 Chisholm Trail, Dalton Twp, Kawartha Lakes",7593 Chisholm Trail,,7593,,7593,,Chisholm Trail,Chisholml,Trail,Trl,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.15525205,44.75846302,0
+6803882,23390,"35 Taylor Road, Dalton Twp, Kawartha Lakes",35 Taylor Road,,35,,35,,Taylor Road,Taylor,Road,Rd,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.14948333,44.70117077,0
+6803883,100433,"122 McKay Avenue, Lindsay, Kawartha Lakes",122 McKay Avenue,,122,,122,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76696566,44.36121751,0
+6803884,100749,"33 Emsley Drive, Lindsay, Kawartha Lakes",33 Emsley Drive,,33,,33,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72426516,44.33672562,0
+6803885,7306,"18 Longfield Drive, Bethany, Kawartha Lakes",18 Longfield Drive,,18,,18,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57468281,44.18260447,0
+6803886,39081,"162 Moorings Drive, Somerville Twp, Kawartha Lakes",162 Moorings Drive,,162,,162,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75500222,44.58830587,0
+6803887,7830,"1846 Highway 35, Manvers Twp, Kawartha Lakes",1846 Highway 35,,1846,,1846,,Highway 35,35,Highway,Hwy,,,,,,35,Manvers Twp,Kawartha Lakes,,,,-78.68579977,44.23057814,0
+6803888,12689,"51 Birch Court, Lindsay, Kawartha Lakes",51 Birch Court,,51,,51,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75758393,44.36111457,0
+6803889,28631,"1066 Black School Road, Mariposa Twp, Kawartha Lakes",1066 Black School Road,,1066,,1066,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.88425248,44.38359114,0
+6803890,39421,"57 Island View Road, Somerville Twp, Kawartha Lakes",57 Island View Road,,57,,57,,Island View Road,Island View,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79696026,44.59600884,0
+6803891,34042,"28 Pickerel Point Road, Fenelon Twp, Kawartha Lakes",28 Pickerel Point Road,,28,,28,,Pickerel Point Road,Pickerel Point,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.72530512,44.4115152,0
+6803892,18694,"48 Stanley Drive, Verulam Twp, Kawartha Lakes",48 Stanley Drive,,48,,48,,Stanley Drive,Stanley,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60729507,44.53163235,0
+6803893,18401,"105 Trinity Drive, Verulam Twp, Kawartha Lakes",105 Trinity Drive,,105,,105,,Trinity Drive,Trinity,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.64115309,44.50815679,0
+6803894,13332,"99 Cook Street, Lindsay, Kawartha Lakes",99 Cook Street,,99,,99,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75413839,44.33368083,0
+6803895,33755,"80 Finch Street, Fenelon Twp, Kawartha Lakes",80 Finch Street,,80,,80,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77504663,44.55722589,0
+6803896,2536,"29 Ryan Road, Emily Twp, Kawartha Lakes",29 Ryan Road,,29,,29,,Ryan Road,Ryan,Road,Rd,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.53188394,44.3510996,0
+6803897,39082,"166 Moorings Drive, Somerville Twp, Kawartha Lakes",166 Moorings Drive,,166,,166,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75493305,44.58812148,0
+6803898,23622,"7691 Chisholm Trail, Dalton Twp, Kawartha Lakes",7691 Chisholm Trail,,7691,,7691,,Chisholm Trail,Chisholml,Trail,Trl,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.15776899,44.76231677,0
+6803899,100750,"47 Emsley Drive, Lindsay, Kawartha Lakes",47 Emsley Drive,,47,,47,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72456917,44.3367805,0
+6803900,100434,"124 McKay Avenue, Lindsay, Kawartha Lakes",124 McKay Avenue,,124,,124,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76696462,44.36130037,0
+6803901,28632,"1114 Black School Road, Mariposa Twp, Kawartha Lakes",1114 Black School Road,,1114,,1114,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.878786,44.38477582,0
+6803902,23391,"202 Monck Road, Dalton Twp, Kawartha Lakes",202 Monck Road,,202,,202,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,,,,-79.14803971,44.70989436,0
+6803903,39422,"59 Island View Road, Somerville Twp, Kawartha Lakes",59 Island View Road,,59,,59,,Island View Road,Island View,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79700479,44.59618979,0
+6803904,23913,"37 Gunsolus Road, Lindsay, Kawartha Lakes",37 Gunsolus Road,,37,,37,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7204128,44.34876002,0
+6803905,7307,"16 Longfield Drive, Bethany, Kawartha Lakes",16 Longfield Drive,,16,,16,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57504524,44.18251875,0
+6803906,12690,"53 Birch Court, Lindsay, Kawartha Lakes",53 Birch Court,,53,,53,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75764366,44.36124489,0
+6803907,7831,"682 Golf Course Road, Manvers Twp, Kawartha Lakes",682 Golf Course Road,,682,,682,,Golf Course Road,Golf Course,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.68456885,44.23417196,0
+6803908,34043,"22 Pickerel Point Road, Fenelon Twp, Kawartha Lakes",22 Pickerel Point Road,,22,,22,,Pickerel Point Road,Pickerel Point,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.72287233,44.40927355,0
+6803909,18695,"4 Country Club Drive, Verulam Twp, Kawartha Lakes",4 Country Club Drive,,4,,4,,Country Club Drive,Country Club,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60718388,44.53098279,0
+6803910,18402,"103 Trinity Drive, Verulam Twp, Kawartha Lakes",103 Trinity Drive,,103,,103,,Trinity Drive,Trinity,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.64121214,44.50842938,0
+6803911,13333,"101 Cook Street, Lindsay, Kawartha Lakes",101 Cook Street,,101,,101,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.7542655,44.33360992,0
+6803912,33756,"78 Finch Street, Fenelon Twp, Kawartha Lakes",78 Finch Street,,78,,78,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77573131,44.55705002,0
+6803913,2537,"51 Russell Drive, Emily Twp, Kawartha Lakes",51 Russell Drive,,51,,51,,Russell Drive,Russell,Drive,Dr,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.53004229,44.3513176,0
+6803914,39083,"168 Moorings Drive, Somerville Twp, Kawartha Lakes",168 Moorings Drive,,168,,168,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75488524,44.58781744,0
+6803915,100751,"49 Emsley Drive, Lindsay, Kawartha Lakes",49 Emsley Drive,,49,,49,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72472047,44.33679999,0
+6803916,100435,"126 McKay Avenue, Lindsay, Kawartha Lakes",126 McKay Avenue,,126,,126,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76696357,44.36138323,0
+6803917,28633,"1051 Peniel Road, Mariposa Twp, Kawartha Lakes",1051 Peniel Road,,1051,,1051,,Peniel Road,Peniel,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.8802515,44.37316741,0
+6803918,23392,"108 Monck Road, Dalton Twp, Kawartha Lakes",108 Monck Road,,108,,108,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,,,,-79.15178065,44.70254481,0
+6803919,39423,"61 Island View Road, Somerville Twp, Kawartha Lakes",61 Island View Road,,61,,61,,Island View Road,Island View,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79700465,44.59637812,0
+6803920,23914,"39 Gunsolus Road, Lindsay, Kawartha Lakes",39 Gunsolus Road,,39,,39,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72036473,44.34865759,0
+6803921,39424,"63 Island View Road, Somerville Twp, Kawartha Lakes",63 Island View Road,,63,,63,,Island View Road,Island View,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79702684,44.59653782,0
+6803922,12691,"57 Birch Court, Lindsay, Kawartha Lakes",57 Birch Court,,57,,57,,Birch Court,Birch,Court,Crt,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75770936,44.36138824,0
+6803923,7833,"702 Golf Course Road, Manvers Twp, Kawartha Lakes",702 Golf Course Road,,702,,702,,Golf Course Road,Golf Course,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.6817581,44.23506256,0
+6803924,7308,"14 Longfield Drive, Bethany, Kawartha Lakes",14 Longfield Drive,,14,,14,,Longfield Drive,Longfield,Drive,Dr,,,,,,,Bethany,Kawartha Lakes,,,,-78.57540705,44.18243379,0
+6803925,18403,"97 Trinity Drive, Verulam Twp, Kawartha Lakes",97 Trinity Drive,,97,,97,,Trinity Drive,Trinity,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.64128983,44.50869541,0
+6803926,34044,"73 Snug Harbour Road, Fenelon Twp, Kawartha Lakes",73 Snug Harbour Road,,73,,73,,Snug Harbour Road,Snug Harbour,Road,Rd,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.72400628,44.41513856,0
+6803927,2538,"55 Russell Drive, Emily Twp, Kawartha Lakes",55 Russell Drive,,55,,55,,Russell Drive,Russell,Drive,Dr,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.52994049,44.35183811,0
+6803928,13334,"103 Cook Street, Lindsay, Kawartha Lakes",103 Cook Street,,103,,103,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75440732,44.33353755,0
+6803929,33757,"74 Finch Street, Fenelon Twp, Kawartha Lakes",74 Finch Street,,74,,74,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.7756746,44.55672462,0
+6803930,39084,"172 Moorings Drive, Somerville Twp, Kawartha Lakes",172 Moorings Drive,,172,,172,,Moorings Drive,Moorings,Drive,Dr,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.75475522,44.587453,0
+6803931,23623,"7749 Chisholm Trail, Dalton Twp, Kawartha Lakes",7749 Chisholm Trail,,7749,,7749,,Chisholm Trail,Chisholml,Trail,Trl,,,,,,,Dalton Twp,Kawartha Lakes,,,,-79.15898478,44.76492509,0
+6803932,18696,"6 Country Club Drive, Verulam Twp, Kawartha Lakes",6 Country Club Drive,,6,,6,,Country Club Drive,Country Club,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.6074929,44.53024767,0
+6803933,23393,"134 Monck Road, Dalton Twp, Kawartha Lakes",134 Monck Road,,134,,134,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,,,,-79.15242987,44.70381657,0
+6803934,100436,"128 McKay Avenue, Lindsay, Kawartha Lakes",128 McKay Avenue,,128,,128,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76696252,44.36146609,0
+6803935,100752,"53 Emsley Drive, Lindsay, Kawartha Lakes",53 Emsley Drive,,53,,53,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72488347,44.33681353,0
+6803936,23915,"41 Gunsolus Road, Lindsay, Kawartha Lakes",41 Gunsolus Road,,41,,41,,Gunsolus Road,Gunsolus,Road,Rd,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72031666,44.34855515,0
+6803937,28634,"1128 Black School Road, Mariposa Twp, Kawartha Lakes",1128 Black School Road,,1128,,1128,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.87693062,44.38507069,0
+6803938,39425,"67 Island View Road, Somerville Twp, Kawartha Lakes",67 Island View Road,,67,,67,,Island View Road,Island View,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.79709032,44.59683289,0
+6803939,12692,"160 Elgin Street, Lindsay, Kawartha Lakes",160 Elgin Street,,160,,160,,Elgin Street,Elgin,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75584961,44.35980807,0
+6803940,7834,"708 Golf Course Road, Manvers Twp, Kawartha Lakes",708 Golf Course Road,,708,,708,,Golf Course Road,Golf Course,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.68214027,44.23641842,0
+6803941,7309,"1 Woodfield Street, Bethany, Kawartha Lakes",1 Woodfield Street,,1,,1,,Woodfield Street,Woodfield,Street,St,,,,,,,Bethany,Kawartha Lakes,,,,-78.57568115,44.1830358,0
+6803942,18404,"93 Trinity Drive, Verulam Twp, Kawartha Lakes",93 Trinity Drive,,93,,93,,Trinity Drive,Trinity,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.64139199,44.5089601,0
+6803943,34045,"81 Snug Harbour Road, Snug Harbour, Kawartha Lakes",81 Snug Harbour Road,,81,,81,,Snug Harbour Road,Snug Harbour,Road,Rd,,,,,,,Snug Harbour,Kawartha Lakes,,,,-78.72350709,44.41633086,0
+6803944,2539,"59 Russell Drive, Emily Twp, Kawartha Lakes",59 Russell Drive,,59,,59,,Russell Drive,Russell,Drive,Dr,,,,,,,Emily Twp,Kawartha Lakes,,,,-78.52962959,44.35268328,0
+6803945,13335,"105 Cook Street, Lindsay, Kawartha Lakes",105 Cook Street,,105,,105,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75455579,44.33348119,0
+6803946,33758,"72 Finch Street, Fenelon Twp, Kawartha Lakes",72 Finch Street,,72,,72,,Finch Street,Finch,Street,St,,,,,,,Fenelon Twp,Kawartha Lakes,,,,-78.77598579,44.55649418,0
+6803947,39085,"166 Potters Road, Somerville Twp, Kawartha Lakes",166 Potters Road,,166,,166,,Potters Road,Potters,Road,Rd,,,,,,,Somerville Twp,Kawartha Lakes,,,,-78.76269067,44.59612712,0
+6803948,23624,"7524 Sadowa Road, Dalton Twp, Kawartha Lakes",7524 Sadowa Road,,7524,,7524,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,,,,-79.15829053,44.75658051,0
+6803949,18697,"28 Birdie Drive, Verulam Twp, Kawartha Lakes",28 Birdie Drive,,28,,28,,Birdie Drive,Birdie,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.60790184,44.5293953,0
+6803950,23394,"169 Monck Road, Dalton Twp, Kawartha Lakes",169 Monck Road,,169,,169,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,Yes,,,-79.15171622,44.70840617,0
+6803951,28635,"1172 Black School Road, Mariposa Twp, Kawartha Lakes",1172 Black School Road,,1172,,1172,,Black School Road,Black School,Road,Rd,,,,,,,Mariposa Twp,Kawartha Lakes,,,,-78.87164372,44.38639722,0
+6803952,100437,"130 McKay Avenue, Lindsay, Kawartha Lakes",130 McKay Avenue,,130,,130,,McKay Avenue,McKay,Avenue,Ave,,,,,,,Lindsay,Kawartha Lakes,,,,-78.76696147,44.36154895,0
+6803953,18405,"91 Trinity Drive, Verulam Twp, Kawartha Lakes",91 Trinity Drive,,91,,91,,Trinity Drive,Trinity,Drive,Dr,,,,,,,Verulam Twp,Kawartha Lakes,,,,-78.64150642,44.50923855,0
+6803954,23395,"177 Monck Road, Dalton Twp, Kawartha Lakes",177 Monck Road,,177,,177,,Monck Road,Monck,Road,Rd,,,,KL 45,,45,Dalton Twp,Kawartha Lakes,Yes,,,-79.15146274,44.70892083,0
+6803955,100753,"55 Emsley Drive, Lindsay, Kawartha Lakes",55 Emsley Drive,,55,,55,,Emsley Drive,Emsley Drive,Drive,Dr,,,,,,,Lindsay,Kawartha Lakes,,,,-78.72506726,44.33680896,0
+6803956,23625,"7478 Sadowa Road, Dalton Twp, Kawartha Lakes",7478 Sadowa Road,,7478,,7478,,Sadowa Road,Sadowa,Road,Rd,,,,KL 6,,6,Dalton Twp,Kawartha Lakes,,,,-79.15970548,44.75560744,0
+6803957,34046,"113 Snug Harbour Road, Snug Harbour, Kawartha Lakes",113 Snug Harbour Road,,113,,113,,Snug Harbour Road,Snug Harbour,Road,Rd,,,,,,,Snug Harbour,Kawartha Lakes,,,,-78.72520799,44.41939492,0
+6803958,7835,"51 Golf Course Road, Manvers Twp, Kawartha Lakes",51 Golf Course Road,,51,,51,,Golf Course Road,Golf Course,Road,Rd,,,,,,,Manvers Twp,Kawartha Lakes,,,,-78.75789288,44.22276644,0
+6803959,13336,"106 Cook Street, Lindsay, Kawartha Lakes",106 Cook Street,,106,,106,,Cook Street,Cook,Street,St,,,,,,,Lindsay,Kawartha Lakes,,,,-78.75499865,44.3338511,0

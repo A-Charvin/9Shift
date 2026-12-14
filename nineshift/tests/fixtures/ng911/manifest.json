@@ -1,0 +1,62 @@
+[
+  {
+    "file": "frontenac_roads.geojson",
+    "source_url": "https://services2.arcgis.com/vJlmDE1PmdTcJF0N/arcgis/rest/services/Frontenac_Road_Nework_View/FeatureServer/0",
+    "offset": 1200,
+    "rows": 300
+  },
+  {
+    "file": "frontenac_civic.geojson",
+    "source_url": "https://services2.arcgis.com/vJlmDE1PmdTcJF0N/arcgis/rest/services/Civic_Address_Points_View_2/FeatureServer/0",
+    "offset": 11000,
+    "rows": 300
+  },
+  {
+    "file": "kawartha_roads.csv",
+    "source_url": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/CKL_Road_Centreline_AGOL/FeatureServer/0",
+    "offset": 2000,
+    "rows": 300
+  },
+  {
+    "file": "kawartha_civic.csv",
+    "source_url": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/CKL_Address_Point_View/FeatureServer/0",
+    "offset": 20000,
+    "rows": 300
+  },
+  {
+    "file": "lennox_roads.csv",
+    "source_url": "https://services.arcgis.com/YmmKxwNVvLQW5zcm/arcgis/rest/services/L_and_A_County_Roads_(View)/FeatureServer/0",
+    "offset": 1000,
+    "rows": 300
+  },
+  {
+    "file": "lennox_civic.csv",
+    "source_url": "https://services.arcgis.com/YmmKxwNVvLQW5zcm/arcgis/rest/services/Civic_Addresses_(View)/FeatureServer/0",
+    "offset": 10000,
+    "rows": 300
+  },
+  {
+    "file": "ottawa_roads.csv",
+    "source_url": "https://maps.ottawa.ca/arcgis/rest/services/Road_Detail/MapServer/3",
+    "offset": 10000,
+    "rows": 300
+  },
+  {
+    "file": "ottawa_civic.csv",
+    "source_url": "https://maps.ottawa.ca/arcgis/rest/services/Address_Information/MapServer/0",
+    "offset": 200000,
+    "rows": 300
+  },
+  {
+    "file": "kingston_roads.csv",
+    "source_url": "https://utility.arcgis.com/usrsvcs/servers/d6bac08f76db4d319f65e0cd3ad7c9db/rest/services/Planning/Road_Centreline/FeatureServer/18",
+    "offset": 1500,
+    "rows": 300
+  },
+  {
+    "file": "kingston_civic.csv",
+    "source_url": "https://utility.arcgis.com/usrsvcs/servers/d76e1fe447e84cb1983c76e1cb9dadb4/rest/services/Planning/Civic_Address_Point_Public/FeatureServer/0",
+    "offset": 30000,
+    "rows": 300
+  }
+]
